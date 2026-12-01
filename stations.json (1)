@@ -1,0 +1,344 @@
+[
+ {
+  "name": "FoX FM Live 1",
+  "url": "http://foxfm.xyz:8080/live1",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Live 2",
+  "url": "http://foxfm.xyz:8080/live2",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Live 3",
+  "url": "http://foxfm.xyz:8080/live3",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Live 4",
+  "url": "http://foxfm.xyz:8080/live4",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM 1",
+  "url": "http://foxfm.xyz/1",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM 2",
+  "url": "http://foxfm.xyz/2",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM 3",
+  "url": "http://foxfm.xyz/3",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM 4",
+  "url": "http://foxfm.xyz/4",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM 5",
+  "url": "http://foxfm.xyz/5",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM 6",
+  "url": "http://foxfm.xyz/6",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM 7",
+  "url": "http://foxfm.xyz/7",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM 8",
+  "url": "http://foxfm.xyz/8",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM 9",
+  "url": "http://foxfm.xyz/9",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Xtra 1",
+  "url": "http://foxfm.xyz:8080/xtra1",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Xtra 2",
+  "url": "http://foxfm.xyz:8080/xtra2",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Xtra 3",
+  "url": "http://foxfm.xyz:8080/xtra3",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM EN 1",
+  "url": "http://foxfm.xyz:8080/en1",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM EN 2",
+  "url": "http://foxfm.xyz:8080/en2",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM FR 1",
+  "url": "http://foxfm.xyz:8080/fr1",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM FR 2",
+  "url": "http://foxfm.xyz:8080/fr2",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM StarzPlay 1",
+  "url": "http://foxfm.xyz:8080/starzplay1",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM StarzPlay 2",
+  "url": "http://foxfm.xyz:8080/starzplay2",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Shasha 1",
+  "url": "http://foxfm.xyz:8080/shasha1",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Shasha 2",
+  "url": "http://foxfm.xyz:8080/shasha2",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Thmanyah 1",
+  "url": "http://foxfm.xyz:8080/thmanyah1",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Thmanyah 2",
+  "url": "http://foxfm.xyz:8080/thmanyah2",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Thmanyah 3",
+  "url": "http://foxfm.xyz:8080/thmanyah3",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Shahid 1",
+  "url": "http://foxfm.xyz:8080/shahid1",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Shahid 2",
+  "url": "http://foxfm.xyz:8080/shahid2",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Alkass 5",
+  "url": "http://foxfm.xyz:8080/alkass5",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Alkass 6",
+  "url": "http://foxfm.xyz:8080/alkass6",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Alkass 7",
+  "url": "http://foxfm.xyz:8080/alkass7",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "FoX FM Alkass 8",
+  "url": "http://foxfm.xyz:8080/alkass8",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "أون سبورت إف إم",
+  "url": "https://carina.streamerr.co:2020/stream/OnSportFM",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "أون سبورت إف إم، بث ثاني",
+  "url": "http://carina.streamerr.co:8108/stream",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "أحمد يحيى 1",
+  "url": "http://anisfm.pp.ua/ahmadyahia1",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "أحمد يحيى 2",
+  "url": "http://anisfm.pp.ua/ahmadyahia2",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "أحمد يحيى 3",
+  "url": "http://anisfm.pp.ua/ahmadyahia3",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "إذاعة الشباب والرياضة، ماسبيرو",
+  "url": "11",
+  "kind": "dm",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "AswatAlweb",
+  "url": "http://37.157.242.105:34412/stream",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "Radio Mars",
+  "url": "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "al shabab sport",
+  "url": "https://stream-175.zeno.fm/9bouvg86zeeuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5Ym91dmc4NnplZXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlBGNlpiWlRjVHF1WmRCR0o1b2NaZXciLCJpYXQiOjE3MjAyNzcxOTAsImV4cCI6MTcyMDI3NzI1MH0.J-HPz8EVAp2O5-NWEEJAZcoN3HsCvCkWb7-xSoZRefY",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "النيل للرياضة، قناة مصرية",
+  "url": "http://149.100.11.235:8080/NileSport/index.m3u8",
+  "kind": "hls",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "البحرين الرياضية 1",
+  "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+  "kind": "hls",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "البحرين الرياضية 2",
+  "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+  "kind": "hls",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "الكويت الرياضية",
+  "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+  "kind": "hls",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "الكويت الرياضية بلس",
+  "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+  "kind": "hls",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "عمان الرياضية",
+  "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+  "kind": "hls",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "الأردن الرياضية",
+  "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
+  "kind": "hls",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "العراقية الرياضية، قناة عراقية",
+  "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+  "kind": "hls",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "الرياضية المغربية، أرياضية",
+  "url": "http://149.100.11.252:8000/play/a065/index.m3u8",
+  "kind": "hls",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "الشارقة الرياضية 1 (صوت فقط)",
+  "url": "2",
+  "kind": "mar",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "الشارقة الرياضية 2 (صوت فقط)",
+  "url": "14",
+  "kind": "mar",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "كورة بلس، البث المباشر",
+  "url": "bc:6416013238001/oUDO5XshN/6403055025112",
+  "kind": "live",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "الكأس الرياضية (الكاس)، يوتيوب",
+  "url": "yt:AlkassTVSports",
+  "kind": "live",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "كورة بلس 2، بث مباشر ثاني",
+  "url": "bc:6416013238001/oUDO5XshN/kp2",
+  "kind": "live",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "كورة بلس 3، بث مباشر ثالث",
+  "url": "bc:6416013238001/oUDO5XshN/kp3",
+  "kind": "live",
+  "cat": "كل المحطات"
+ }
+]
