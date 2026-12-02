@@ -198,18 +198,6 @@
   "cat": "كل المحطات"
  },
  {
-  "name": "أون سبورت إف إم",
-  "url": "https://carina.streamerr.co:2020/stream/OnSportFM",
-  "kind": "mp3",
-  "cat": "كل المحطات"
- },
- {
-  "name": "أون سبورت إف إم، بث ثاني",
-  "url": "http://carina.streamerr.co:8108/stream",
-  "kind": "mp3",
-  "cat": "كل المحطات"
- },
- {
   "name": "أحمد يحيى 1",
   "url": "http://anisfm.pp.ua/ahmadyahia1",
   "kind": "mp3",
@@ -228,13 +216,49 @@
   "cat": "كل المحطات"
  },
  {
+  "name": "أون سبورت إف إم",
+  "url": "https://carina.streamerr.co:2020/stream/OnSportFM",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "أون سبورت إف إم، بث ثاني",
+  "url": "http://carina.streamerr.co:8108/stream",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
   "name": "إذاعة الشباب والرياضة، ماسبيرو",
   "url": "11",
   "kind": "dm",
   "cat": "كل المحطات"
  },
  {
-  "name": "AswatAlweb",
+  "name": "كورة بلس، البث المباشر",
+  "url": "bc:6416013238001/oUDO5XshN/6403055025112",
+  "kind": "live",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "كورة بلس 2، بث مباشر ثاني",
+  "url": "bc:6416013238001/oUDO5XshN/kp2",
+  "kind": "live",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "كورة بلس 3، بث مباشر ثالث",
+  "url": "bc:6416013238001/oUDO5XshN/kp3",
+  "kind": "live",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "اصوات ويب 1",
+  "url": "http://15.224.51.79/listen/aswatalweb/radio.mp3",
+  "kind": "mp3",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "اصوات ويب 2",
   "url": "http://37.157.242.105:34412/stream",
   "kind": "mp3",
   "cat": "كل المحطات"
@@ -318,26 +342,14 @@
   "cat": "كل المحطات"
  },
  {
-  "name": "كورة بلس، البث المباشر",
-  "url": "bc:6416013238001/oUDO5XshN/6403055025112",
-  "kind": "live",
-  "cat": "كل المحطات"
- },
- {
   "name": "الكأس الرياضية (الكاس)، يوتيوب",
   "url": "yt:AlkassTVSports",
   "kind": "live",
   "cat": "كل المحطات"
  },
  {
-  "name": "كورة بلس 2، بث مباشر ثاني",
-  "url": "bc:6416013238001/oUDO5XshN/kp2",
-  "kind": "live",
-  "cat": "كل المحطات"
- },
- {
-  "name": "كورة بلس 3، بث مباشر ثالث",
-  "url": "bc:6416013238001/oUDO5XshN/kp3",
+  "name": "بي إن سبورتس الإخبارية (يوتيوب رسمي)",
+  "url": "yt:beINSPORTS",
   "kind": "live",
   "cat": "كل المحطات"
  }
