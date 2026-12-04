@@ -352,5 +352,17 @@
   "url": "yt:beINSPORTS",
   "kind": "live",
   "cat": "كل المحطات"
+ },
+ {
+  "name": "القنوات الرياضية السعودية، يوتيوب رسمي",
+  "url": "yt:Riyadiyatv",
+  "kind": "live",
+  "cat": "كل المحطات"
+ },
+ {
+  "name": "أبوظبي الرياضية، يوتيوب رسمي",
+  "url": "yt:adsportstv",
+  "kind": "live",
+  "cat": "كل المحطات"
  }
 ]
