@@ -364,5 +364,11 @@
   "url": "yt:adsportstv",
   "kind": "live",
   "cat": "كل المحطات"
+ },
+ {
+  "name": "أبوظبي الرياضية 2، يوتيوب رسمي",
+  "url": "yt:ADSportsTV2",
+  "kind": "live",
+  "cat": "كل المحطات"
  }
 ]
