@@ -270,6 +270,18 @@
     "cat": "كل المحطات"
   },
   {
+    "name": "قناة الأهلي",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=22320&cat=200",
+    "kind": "hls",
+    "cat": "كل المحطات"
+  },
+  {
+    "name": "قناة الزمالك",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=5528&cat=200",
+    "kind": "hls",
+    "cat": "كل المحطات"
+  },
+  {
     "name": "اصوات ويب 1",
     "url": "http://15.224.51.79/listen/aswatalweb/radio.mp3",
     "kind": "mp3",
