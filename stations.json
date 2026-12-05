@@ -418,5 +418,11 @@
   "url": "https://webradio1.tda.dz:8001/Chaine3_64K.mp3",
   "kind": "mp3",
   "cat": "إذاعات"
+ },
+ {
+  "name": "شاين 1، القناة الأولى الجزائرية",
+  "url": "https://webradio1.tda.dz:8001/Chaine1_64K.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات"
  }
 ]
