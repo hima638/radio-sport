@@ -424,5 +424,11 @@
   "url": "https://webradio1.tda.dz:8001/Chaine1_64K.mp3",
   "kind": "mp3",
   "cat": "إذاعات"
+ },
+ {
+  "name": "Radio Tunisie Jeunes، تونس",
+  "url": "http://rtstream.tanitweb.com/jeunes",
+  "kind": "mp3",
+  "cat": "إذاعات"
  }
 ]
