@@ -234,6 +234,24 @@
     "cat": "كل المحطات"
   },
   {
+    "name": "أون سبورت 1",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=3947&cat=200",
+    "kind": "hls",
+    "cat": "كل المحطات"
+  },
+  {
+    "name": "أون سبورت ماكس",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=3257&cat=200",
+    "kind": "hls",
+    "cat": "كل المحطات"
+  },
+  {
+    "name": "أون سبورت بلس",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=168520&cat=200",
+    "kind": "hls",
+    "cat": "كل المحطات"
+  },
+  {
     "name": "كورة بلس، البث المباشر",
     "url": "bc:6416013238001/oUDO5XshN/6403055025112",
     "kind": "live",
