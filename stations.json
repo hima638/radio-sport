@@ -430,5 +430,17 @@
   "url": "http://rtstream.tanitweb.com/jeunes",
   "kind": "mp3",
   "cat": "إذاعات"
+ },
+ {
+  "name": "الكأس 2، بث مباشر (الدوري القطري ومونديال الشباب)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=5869&cat=471",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "الكأس 4، بث مباشر (كرة سلة وبطولات أخرى)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=5871&cat=471",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
  }
 ]
