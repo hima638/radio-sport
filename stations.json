@@ -460,5 +460,101 @@
   "url": "https://0.ghost-b1c.workers.dev/stream?id=83424&cat=471",
   "kind": "hls",
   "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "الكأس 6، بث مباشر",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=83425&cat=471",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "beIN Sports 1، بث مباشر (تعليق عربي)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=4128&cat=333",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "beIN Sports 2، بث مباشر (تعليق عربي)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=4129&cat=333",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "beIN Sports 3، بث مباشر (تعليق عربي)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=4132&cat=333",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "beIN Sports 4، بث مباشر (تعليق عربي)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=4134&cat=333",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "beIN Sports 5، بث مباشر (تعليق عربي)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=4136&cat=333",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "beIN Sports 6، بث مباشر (تعليق عربي)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=4138&cat=333",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "beIN Sports 7، بث مباشر (تعليق عربي)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=4139&cat=333",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "beIN Sports 8، بث مباشر (تعليق عربي)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=4170&cat=333",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "beIN Sports 9، بث مباشر (تعليق عربي)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=4967&cat=333",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "ألوان الرياضية 1، بث مباشر",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=156588&cat=7193",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "ألوان الرياضية 2، بث مباشر",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=156589&cat=7193",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "ألوان الرياضية 3، بث مباشر",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=156590&cat=7193",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "ألوان الرياضية 4، بث مباشر",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=156591&cat=7193",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "ألوان الرياضية 5، بث مباشر",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=156592&cat=7193",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "ألوان الرياضية 6، بث مباشر",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=156593&cat=7193",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
  }
 ]
