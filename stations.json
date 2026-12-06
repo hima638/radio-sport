@@ -432,8 +432,20 @@
   "cat": "إذاعات"
  },
  {
+  "name": "الكأس 1، بث مباشر (الدوري القطري)",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=5868&cat=471",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
   "name": "الكأس 2، بث مباشر (الدوري القطري ومونديال الشباب)",
   "url": "https://0.ghost-b1c.workers.dev/stream?id=5869&cat=471",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "الكأس 3، بث مباشر",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=5870&cat=471",
   "kind": "hls",
   "cat": "القنوات الصوتية"
  },
