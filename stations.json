@@ -454,5 +454,11 @@
   "url": "https://0.ghost-b1c.workers.dev/stream?id=5871&cat=471",
   "kind": "hls",
   "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "الكأس 5، بث مباشر",
+  "url": "https://0.ghost-b1c.workers.dev/stream?id=83424&cat=471",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
  }
 ]
