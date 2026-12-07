@@ -586,53 +586,5 @@
   "url": "https://0.ghost-b1c.workers.dev/stream?id=156593&cat=7193",
   "kind": "hls",
   "cat": "القنوات الصوتية"
- },
- {
-  "name": "أبوظبي الرياضية 1، بث مباشر",
-  "url": "https://0.ghost-b1c.workers.dev/stream?id=117208&cat=1684",
-  "kind": "hls",
-  "cat": "القنوات الصوتية"
- },
- {
-  "name": "أبوظبي الرياضية 2، بث مباشر",
-  "url": "https://0.ghost-b1c.workers.dev/stream?id=5354&cat=467",
-  "kind": "hls",
-  "cat": "القنوات الصوتية"
- },
- {
-  "name": "أبوظبي الرياضية 3، بث مباشر",
-  "url": "https://0.ghost-b1c.workers.dev/stream?id=4181&cat=355",
-  "kind": "hls",
-  "cat": "القنوات الصوتية"
- },
- {
-  "name": "أبوظبي الرياضية 4، بث مباشر",
-  "url": "https://0.ghost-b1c.workers.dev/stream?id=4182&cat=355",
-  "kind": "hls",
-  "cat": "القنوات الصوتية"
- },
- {
-  "name": "أبوظبي الرياضية بريميوم 1، بث مباشر",
-  "url": "https://0.ghost-b1c.workers.dev/stream?id=117204&cat=1684",
-  "kind": "hls",
-  "cat": "القنوات الصوتية"
- },
- {
-  "name": "أبوظبي الرياضية بريميوم 2، بث مباشر",
-  "url": "https://0.ghost-b1c.workers.dev/stream?id=117205&cat=1684",
-  "kind": "hls",
-  "cat": "القنوات الصوتية"
- },
- {
-  "name": "دبي الرياضية 1، بث مباشر",
-  "url": "https://0.ghost-b1c.workers.dev/stream?id=158067&cat=7200",
-  "kind": "hls",
-  "cat": "القنوات الصوتية"
- },
- {
-  "name": "دبي الرياضية 2، بث مباشر",
-  "url": "https://0.ghost-b1c.workers.dev/stream?id=158068&cat=7200",
-  "kind": "hls",
-  "cat": "القنوات الصوتية"
  }
 ]
