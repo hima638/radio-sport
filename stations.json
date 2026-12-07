@@ -586,5 +586,11 @@
   "url": "https://0.ghost-b1c.workers.dev/stream?id=156593&cat=7193",
   "kind": "hls",
   "cat": "القنوات الصوتية"
+ },
+ {
+  "name": "برايم، سوريا — بث مباشر",
+  "url": "https://cdn.bestream.io/prime/prime.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية"
  }
 ]
