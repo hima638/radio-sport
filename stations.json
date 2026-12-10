@@ -343,48 +343,6 @@
     "group": "مصر"
   },
   {
-    "name": "ألوان الرياضية 1، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156588&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "ألوان الرياضية 2، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156589&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "ألوان الرياضية 3، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156590&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "ألوان الرياضية 4، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156591&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "ألوان الرياضية 5، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156592&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "ألوان الرياضية 6، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156593&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
     "name": "قناة الأهلي — بث تالت (مسار بديل)",
     "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzE0OS0xMDAtMTEtMjM1LnNzbGlwLmlvOjgwODAvQWxBaGx5SEQvdHJhY2tzLWExL21vbm8ubTN1OA",
     "kind": "hls",
@@ -481,6 +439,48 @@
     "kind": "hls",
     "cat": "القنوات الصوتية",
     "group": "مصر"
+  },
+  {
+    "name": "ألوان الرياضية 1، بث مباشر",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=156588&cat=7193",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "ألوان"
+  },
+  {
+    "name": "ألوان الرياضية 2، بث مباشر",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=156589&cat=7193",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "ألوان"
+  },
+  {
+    "name": "ألوان الرياضية 3، بث مباشر",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=156590&cat=7193",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "ألوان"
+  },
+  {
+    "name": "ألوان الرياضية 4، بث مباشر",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=156591&cat=7193",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "ألوان"
+  },
+  {
+    "name": "ألوان الرياضية 5، بث مباشر",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=156592&cat=7193",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "ألوان"
+  },
+  {
+    "name": "ألوان الرياضية 6، بث مباشر",
+    "url": "https://0.ghost-b1c.workers.dev/stream?id=156593&cat=7193",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "ألوان"
   },
   {
     "name": "beIN Sports 1، بث مباشر (تعليق عربي)",
