@@ -721,8 +721,43 @@
     "group": "الإمارات"
   },
   {
+    "name": "دبي الرياضية 1 — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTMubTN1OA",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "دبي الرياضية 1 — مصدر تاني 2",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83Mzk5Lm0zdTg",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
     "name": "أبوظبي الرياضية 1",
     "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660653&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "أبوظبي الرياضية 1 — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjEubTN1OA",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "أبوظبي الرياضية 1 — مسار تاني (Starzplay HD)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE1JmV4dGVuc2lvbj1tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "أبوظبي الرياضية 1 — مسار تاني (4K)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE0JmV4dGVuc2lvbj1tM3U4",
     "kind": "hls",
     "cat": "القنوات الصوتية",
     "group": "الإمارات"
@@ -735,8 +770,43 @@
     "group": "الإمارات"
   },
   {
+    "name": "أبوظبي الرياضية 2 — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjIubTN1OA",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "أبوظبي الرياضية 2 — مسار تاني (Starzplay HD)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE3JmV4dGVuc2lvbj1tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "أبوظبي الرياضية 2 — مسار تاني (4K)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE2JmV4dGVuc2lvbj1tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
     "name": "أد سبورت بريميوم 1",
     "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660656&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "أد سبورت بريميوم 1 — مسار تاني (Starzplay HD)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE5JmV4dGVuc2lvbj1tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "أد سبورت بريميوم 1 — مسار تاني (4K)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE4JmV4dGVuc2lvbj1tM3U4",
     "kind": "hls",
     "cat": "القنوات الصوتية",
     "group": "الإمارات"
@@ -749,8 +819,43 @@
     "group": "الإمارات"
   },
   {
+    "name": "أد سبورت بريميوم 2 — مسار تاني (Starzplay HD)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDIxJmV4dGVuc2lvbj1tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "أد سبورت بريميوم 2 — مسار تاني (4K)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDIwJmV4dGVuc2lvbj1tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "أد سبورت آسيا 1",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDIzJmV4dGVuc2lvbj1tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "أد سبورت آسيا 2",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDI1JmV4dGVuc2lvbj1tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
     "name": "ياس الرياضية",
     "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660660&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "ياس الرياضية — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MDkubTN1OA",
     "kind": "hls",
     "cat": "القنوات الصوتية",
     "group": "الإمارات"
@@ -763,8 +868,36 @@
     "group": "الإمارات"
   },
   {
+    "name": "دبي ريسينج 1 — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTUubTN1OA",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "دبي ريسينج 1 — مسار تاني، مصدر مختلف",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIxJmV4dGVuc2lvbj1tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
     "name": "دبي ريسينج 2",
     "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660658&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "دبي ريسينج 2 — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTYubTN1OA",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
+    "name": "دبي ريسينج 2 — مسار تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIyJmV4dGVuc2lvbj1tM3U4",
     "kind": "hls",
     "cat": "القنوات الصوتية",
     "group": "الإمارات"
@@ -777,8 +910,22 @@
     "group": "الإمارات"
   },
   {
+    "name": "دبي ريسينج 3 — مسار تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIwJmV4dGVuc2lvbj1tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
     "name": "السعودية الرياضية 1",
     "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660690&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "السعودية"
+  },
+  {
+    "name": "السعودية الرياضية 1 — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1NC5tM3U4",
     "kind": "hls",
     "cat": "القنوات الصوتية",
     "group": "السعودية"
@@ -791,8 +938,22 @@
     "group": "السعودية"
   },
   {
+    "name": "السعودية الرياضية 2 — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1My5tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "السعودية"
+  },
+  {
     "name": "السعودية الرياضية 3",
     "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660688&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "السعودية"
+  },
+  {
+    "name": "السعودية الرياضية 3 — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1Mi5tM3U4",
     "kind": "hls",
     "cat": "القنوات الصوتية",
     "group": "السعودية"
@@ -1036,6 +1197,13 @@
     "group": "العراق والشام"
   },
   {
+    "name": "فلسطين الرياضية — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83NjYxNy5tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "العراق والشام"
+  },
+  {
     "name": "الأردن الرياضية",
     "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660745&extension=m3u8",
     "kind": "hls",
@@ -1085,8 +1253,22 @@
     "group": "ليبيا"
   },
   {
+    "name": "ليبيا الرياضية 1 — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83NTkyMi5tM3U4",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "ليبيا"
+  },
+  {
     "name": "ليبيا الرياضية 2",
     "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660756&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "ليبيا"
+  },
+  {
+    "name": "ليبيا الرياضية 2 — مصدر تاني",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDQ1NjgubTN1OA",
     "kind": "hls",
     "cat": "القنوات الصوتية",
     "group": "ليبيا"
