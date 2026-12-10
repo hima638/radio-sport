@@ -901,5 +901,33 @@
     "kind": "mp3",
     "cat": "إذاعات",
     "group": "إذاعات"
+  },
+  {
+    "name": "الرياضية المغربية — بث أول (صوت فقط)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9zdHJlYW0tbGIubGl2ZW1lZGlhbWEuY29tL2FycnlhZGlhLXRudC9obHMvbWFzdGVyLm0zdTg",
+    "kind": "hls",
+    "cat": "إذاعات",
+    "group": "إذاعات"
+  },
+  {
+    "name": "الرياضية المغربية — بث ثاني (صوت فقط)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9zdHJlYW0tbGIubGl2ZW1lZGlhbWEuY29tL2FycnlhZGlhLWhkLTAxL2hscy9tYXN0ZXIubTN1OA",
+    "kind": "hls",
+    "cat": "إذاعات",
+    "group": "إذاعات"
+  },
+  {
+    "name": "راديو أوريون 88.3، لبنان",
+    "url": "https://streams.radiomast.io/69a2563f-dc86-4b76-a823-a4c314b08bdf",
+    "kind": "mp3",
+    "cat": "إذاعات",
+    "group": "إذاعات"
+  },
+  {
+    "name": "راديو بلوس، المغرب",
+    "url": "https://hosting.studioradiomedia.fr:3040/stream",
+    "kind": "mp3",
+    "cat": "إذاعات",
+    "group": "إذاعات"
   }
 ]
