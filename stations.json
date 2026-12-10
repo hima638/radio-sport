@@ -929,5 +929,306 @@
     "kind": "mp3",
     "cat": "إذاعات",
     "group": "إذاعات"
+  },
+  {
+    "name": "أون سبورت 1 — FHD",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977934&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "أون سبورت 1 — HD",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977936&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "أون سبورت 1 — SD",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977937&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "أون سبورت ماكس — FHD",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977938&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "أون سبورت ماكس — HD",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977940&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "أون سبورت بلس — FHD",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977942&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "أون سبورت بلس — HD",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977944&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "قناة الأهلي",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660254&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "قناة الزمالك",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660253&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "النيل للرياضية",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660264&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "دبي الرياضية 1",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660661&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "أبوظبي الرياضية 1",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660653&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "أبوظبي الرياضية 2",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660654&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "أد سبورت بريميوم 1",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660656&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "أد سبورت بريميوم 2",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660655&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "ياس الرياضية",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660660&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "دبي ريسينج 1",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660659&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "دبي ريسينج 2",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660658&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "دبي ريسينج 3",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660657&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الكأس 1",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712436&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الكأس 2",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712437&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الكأس 3",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712438&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الكأس 4",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712439&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الكأس 5",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712440&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "السعودية الرياضية 1",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660690&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "السعودية الرياضية 2",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660689&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "السعودية الرياضية 3",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660688&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "السعودية الرياضية 4",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660687&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الرياضية المغربية",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368694&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الرياضية المغربية — أولمبياد",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=853126&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الرياضية المغربية TNT",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368676&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "العراقية الرياضية",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660405&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الربيع الرياضية",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660414&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "فلسطين الرياضية",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660734&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الأردن الرياضية",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660745&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "ليبيا الرياضية 1",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660757&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "ليبيا الرياضية 2",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660756&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الكويت الرياضية",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660824&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "الكويت الرياضية بلس",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660818&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "عمان الرياضية",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660832&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "البحرين الرياضية 1",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=2074229&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "البحرين الرياضية 2",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=2074230&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
+  },
+  {
+    "name": "قناة الأهلي — مسار ثاني",
+    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368753&extension=m3u8",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "GAMERDZ"
   }
 ]
