@@ -1302,6 +1302,13 @@
     "group": "الإمارات"
   },
   {
+    "name": "الشارقة الرياضية 1 — مسار حقيقي (لينك قابل للمشاركة)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTIubTN1OA",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "الإمارات"
+  },
+  {
     "name": "السعودية الرياضية 1",
     "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660690&extension=m3u8",
     "kind": "hls",
@@ -1729,6 +1736,20 @@
     "group": "المغرب"
   },
   {
+    "name": "الرياضية الأولمبية المغربية — مسار جديد (HD)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDcubTN1OA",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "المغرب"
+  },
+  {
+    "name": "الرياضية الأولمبية المغربية — مسار جديد (4K)",
+    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDgubTN1OA",
+    "kind": "hls",
+    "cat": "القنوات الصوتية",
+    "group": "المغرب"
+  },
+  {
     "name": "ليبيا الرياضية 1",
     "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660757&extension=m3u8",
     "kind": "hls",
@@ -1894,6 +1915,20 @@
     "url": "https://hosting.studioradiomedia.fr:3040/stream",
     "kind": "mp3",
     "cat": "إذاعات",
+    "group": "إذاعات"
+  },
+  {
+    "name": "يو إف إم 95.5 — مسار شغال (بورت 8000)",
+    "url": "http://stream.ufmradio.com:8000/;stream.mp3",
+    "kind": "mp3",
+    "cat": "القنوات الصوتية",
+    "group": "إذاعات"
+  },
+  {
+    "name": "إذاعة الشباب والرياضة — مسار شغال (zeno)",
+    "url": "https://stream.zeno.fm/9bouvg86zeeuv",
+    "kind": "mp3",
+    "cat": "القنوات الصوتية",
     "group": "إذاعات"
   }
 ]
