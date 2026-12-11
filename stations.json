@@ -1,1934 +1,1934 @@
 [
-  {
-    "name": "FoX FM Live 1",
-    "url": "https://vulpfm.cc/live1",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM Live 2",
-    "url": "https://vulpfm.cc/live2",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM Live 3",
-    "url": "https://vulpfm.cc/live3",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM Live 4",
-    "url": "https://vulpfm.cc/live4",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM 1",
-    "url": "https://vulpfm.cc/1",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM 2",
-    "url": "https://vulpfm.cc/2",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM 3",
-    "url": "https://vulpfm.cc/3",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM 4",
-    "url": "https://vulpfm.cc/4",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM 5",
-    "url": "https://vulpfm.cc/5",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM 6",
-    "url": "https://vulpfm.cc/6",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM 7",
-    "url": "https://vulpfm.cc/7",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM 8",
-    "url": "https://vulpfm.cc/8",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM 9",
-    "url": "https://vulpfm.cc/9",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM Xtra 1",
-    "url": "https://vulpfm.cc/xtra1",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM Xtra 2",
-    "url": "https://vulpfm.cc/xtra2",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM Xtra 3",
-    "url": "https://vulpfm.cc/xtra3",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM EN 1",
-    "url": "https://vulpfm.cc/en1",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM EN 2",
-    "url": "https://vulpfm.cc/en2",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM FR 1",
-    "url": "https://vulpfm.cc/fr1",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM FR 2",
-    "url": "https://vulpfm.cc/fr2",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "فوكس إف إم"
-  },
-  {
-    "name": "FoX FM Shahid 1",
-    "url": "https://vulpfm.cc/shahid1",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "شاهد"
-  },
-  {
-    "name": "FoX FM Shahid 2",
-    "url": "https://vulpfm.cc/shahid2",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "شاهد"
-  },
-  {
-    "name": "FoX FM Thmanyah 1",
-    "url": "https://vulpfm.cc/thmanyah1",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "ثمانية"
-  },
-  {
-    "name": "FoX FM Thmanyah 2",
-    "url": "https://vulpfm.cc/thmanyah2",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "ثمانية"
-  },
-  {
-    "name": "FoX FM Thmanyah 3",
-    "url": "https://vulpfm.cc/thmanyah3",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "ثمانية"
-  },
-  {
-    "name": "FoX FM StarzPlay 1",
-    "url": "https://vulpfm.cc/starzplay1",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "ستارز بلاي"
-  },
-  {
-    "name": "FoX FM StarzPlay 2",
-    "url": "https://vulpfm.cc/starzplay2",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "ستارز بلاي"
-  },
-  {
-    "name": "FoX FM Shasha 1",
-    "url": "https://vulpfm.cc/shasha1",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "شاشا"
-  },
-  {
-    "name": "FoX FM Shasha 2",
-    "url": "https://vulpfm.cc/shasha2",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "شاشا"
-  },
-  {
-    "name": "FoX FM Alkass 5",
-    "url": "https://vulpfm.cc/alkass5",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "الكأس"
-  },
-  {
-    "name": "FoX FM Alkass 6",
-    "url": "https://vulpfm.cc/alkass6",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "الكأس"
-  },
-  {
-    "name": "FoX FM Alkass 7",
-    "url": "https://vulpfm.cc/alkass7",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "الكأس"
-  },
-  {
-    "name": "FoX FM Alkass 8",
-    "url": "https://vulpfm.cc/alkass8",
-    "kind": "mp3",
-    "cat": "FoX FM",
-    "group": "الكأس"
-  },
-  {
-    "name": "أون سبورت 1",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=3947&cat=200",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت 1 — بث تاني، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=3952&cat=200",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت ماكس",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=3257&cat=200",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت ماكس — بث تاني، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=3256&cat=200",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت بلس",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=168520&cat=200",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت بلس — بث تاني، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=155775&cat=200",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "كورة بلس، البث المباشر",
-    "url": "https://fastly.live.brightcove.com/6403055025112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjY0MDMwNTUwMjUxMTIifQ.Csg7lrJRiTyrEmve4yHdrm4fs715JRMK6TTz7YvCg1c/chunklist_audio0.m3u8",
-    "kind": "live",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "كورة بلس 2، بث مباشر ثاني",
-    "url": "bc:6416013238001/oUDO5XshN/kp2",
-    "kind": "live",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "كورة بلس 3، بث مباشر ثالث",
-    "url": "bc:6416013238001/oUDO5XshN/kp3",
-    "kind": "live",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الأهلي",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=22320&cat=200",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الأهلي — بث تاني، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=84&cat=200",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الأهلي — بث تالت، صوت فقط",
-    "url": "http://149-100-11-235.sslip.io:8080/AlAhlyHD/tracks-a1/mono.m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الزمالك",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=5528&cat=200",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الزمالك — بث تاني، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=5529&cat=200",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الزمالك — بث تالت، صوت فقط",
-    "url": "http://149-100-11-235.sslip.io:8080/ZamalekSports/tracks-a1/mono.m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "النيل للرياضية — صوت فقط، بث مباشر",
-    "url": "http://149-100-11-235.sslip.io:8080/NileSport/tracks-a1/mono.m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الأهلي — بث تالت (مسار بديل)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzE0OS0xMDAtMTEtMjM1LnNzbGlwLmlvOjgwODAvQWxBaGx5SEQvdHJhY2tzLWExL21vbm8ubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الزمالك — بث تالت (مسار بديل)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzE0OS0xMDAtMTEtMjM1LnNzbGlwLmlvOjgwODAvWmFtYWxla1Nwb3J0cy90cmFja3MtYTEvbW9uby5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "النيل للرياضية — مسار بديل",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzE0OS0xMDAtMTEtMjM1LnNzbGlwLmlvOjgwODAvTmlsZVNwb3J0L3RyYWNrcy1hMS9tb25vLm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت 1 — FHD",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977934&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت 1 — HD",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977936&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت 1 — SD",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977937&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت 1 — بث زيادة (HD)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMTMxNy5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت 1 — بث زيادة (SD)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83MTg5Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون تايم سبورتس 2",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84NTM2NjMubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون تايم سبورتس 2 — مسار تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84NTM2NjIubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت ماكس — FHD",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977938&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت ماكس — HD",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977940&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت بلس — FHD",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977942&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت بلس — HD",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1977944&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الأهلي",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660254&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الزمالك",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660253&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "النيل للرياضية",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660264&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "قناة الأهلي — مسار ثاني",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368753&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "ألوان الرياضية 1، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156588&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "ألوان"
-  },
-  {
-    "name": "ألوان الرياضية 2، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156589&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "ألوان"
-  },
-  {
-    "name": "ألوان الرياضية 3، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156590&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "ألوان"
-  },
-  {
-    "name": "ألوان الرياضية 4، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156591&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "ألوان"
-  },
-  {
-    "name": "ألوان الرياضية 5، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156592&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "ألوان"
-  },
-  {
-    "name": "ألوان الرياضية 6، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=156593&cat=7193",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "ألوان"
-  },
-  {
-    "name": "beIN Sports 1، بث مباشر (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4128&cat=333",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 1 — جودة ثانية (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4111&cat=332",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 1 — جودة ثالثة (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=154718&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2، بث مباشر (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4129&cat=333",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2 — جودة ثانية (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4113&cat=332",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2 — جودة ثالثة (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=154719&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2 — بث رابع (SS)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk1NS5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2 — بث خامس (NX)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk1Ni5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3، بث مباشر (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4132&cat=333",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3 — جودة ثانية (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4115&cat=332",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3 — جودة ثالثة (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=154720&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3 — بث رابع (SS)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2Mi5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3 — بث خامس (NX)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2My5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 4، بث مباشر (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4134&cat=333",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 4 — جودة ثانية (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4119&cat=332",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 4 — جودة ثالثة (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=154721&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 4 — بث رابع (SS)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2Ni5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 4 — بث خامس (NX)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2Ny5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 5، بث مباشر (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4136&cat=333",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 5 — جودة ثانية (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4123&cat=332",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 5 — جودة ثالثة (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=154722&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 5 — بث رابع (NX)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMTc5NDUubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 6، بث مباشر (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4138&cat=333",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 6 — جودة ثانية (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4126&cat=332",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 6 — جودة ثالثة (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=154723&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 7، بث مباشر (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4139&cat=333",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 7 — جودة ثانية (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4127&cat=332",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 7 — جودة ثالثة (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=154724&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 8، بث مباشر (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4170&cat=333",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 8 — جودة ثانية (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4965&cat=332",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 8 — جودة ثالثة (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=154725&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 9، بث مباشر (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4967&cat=333",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 9 — جودة ثانية (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=3961&cat=332",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 9 — جودة ثالثة (تعليق عربي)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=154726&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 1 — SS — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC81MjQwLm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 1 — SS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzUyNDAubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 1 — مسار تاني — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjEwMzAubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 1 — مسار تاني — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzY2MTAzMC5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2 — SS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTU1Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2 — NX — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTU2Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2 — MS — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2MC5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2 — MS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTYwLm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2 — SA — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2MS5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 2 — SA — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTYxLm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3 — SS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTYyLm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3 — NX — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTYzLm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3 — MS — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2NC5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3 — MS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTY0Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3 — SA — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2NS5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 3 — SA — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTY1Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 4 — SS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTY2Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 4 — NX — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTY3Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 5 — NX — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzExNzk0NS5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 6 — SS — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMTc5NDkubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 6 — SS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzExNzk0OS5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 6 — مسار تاني — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjEwMzUubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 6 — مسار تاني — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzY2MTAzNS5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 7 — SS — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8yOTAzNzEubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 7 — SS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzI5MDM3MS5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 7 — مسار تاني — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjEwMzYubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 7 — مسار تاني — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzY2MTAzNi5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 8 — SS — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC81NzY0OTYubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 8 — SS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzU3NjQ5Ni5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 8 — مسار تاني — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjEwMzcubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 8 — مسار تاني — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzY2MTAzNy5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 9 — SS — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC81NzY1MDAubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 9 — SS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzU3NjUwMC5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 9 — مسار تاني — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjEwMzgubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports 9 — مسار تاني — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzY2MTAzOC5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports الإخبارية — SS — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzUyMjkubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports الإخبارية — FHD — مصدر satlin",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8yNzcxMjgwLm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "beIN Sports الإخبارية — FHD — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzI3NzEyODAubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "أون سبورت 1 — بث زيادة — HD — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzExMzE3Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون سبورت 1 — بث زيادة — SD — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzcxODkubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون تايم سبورتس 2 — HD — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzg1MzY2My5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "أون تايم سبورتس 2 — مسار تاني — مصدر vipzd",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzg1MzY2Mi5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "مصر"
-  },
-  {
-    "name": "بي إن سبورتس الإخبارية — بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=2233&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "بي إن سبورتس الإخبارية — بث بديل",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=2233&cat=331",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "بي إن سبورتس المفتوحة إتش دي — بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=87509&cat=332",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "بي إن سبورتس المفتوحة إتش دي — بث بديل",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=4996&cat=283",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "بي إن سبورتس الإخبارية — مسار شغال",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC81MjI5Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "بي إن سبورتس الإخبارية — مسار شغال 2",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8yNzcxMjc5Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "بي إن سبورت"
-  },
-  {
-    "name": "الشارقة الرياضية 1 (صوت فقط)",
-    "url": "2",
-    "kind": "mar",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "الشارقة الرياضية 2 (صوت فقط)",
-    "url": "14",
-    "kind": "mar",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي الرياضية 1",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660661&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي الرياضية 1 — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTMubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي الرياضية 1 — مصدر تاني 2",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83Mzk5Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أبوظبي الرياضية 1",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660653&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أبوظبي الرياضية 1 — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjEubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أبوظبي الرياضية 1 — مسار تاني (Starzplay HD)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE1JmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أبوظبي الرياضية 1 — مسار تاني (4K)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE0JmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أبوظبي الرياضية 2",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660654&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أبوظبي الرياضية 2 — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjIubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أبوظبي الرياضية 2 — مسار تاني (Starzplay HD)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE3JmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أبوظبي الرياضية 2 — مسار تاني (4K)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE2JmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أد سبورت بريميوم 1",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660656&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أد سبورت بريميوم 1 — مسار تاني (Starzplay HD)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE5JmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أد سبورت بريميوم 1 — مسار تاني (4K)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE4JmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أد سبورت بريميوم 2",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660655&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أد سبورت بريميوم 2 — مسار تاني (Starzplay HD)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDIxJmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أد سبورت بريميوم 2 — مسار تاني (4K)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDIwJmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أد سبورت آسيا 1",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDIzJmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "أد سبورت آسيا 2",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDI1JmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "ياس الرياضية",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660660&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "ياس الرياضية — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MDkubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي ريسينج 1",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660659&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي ريسينج 1 — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTUubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي ريسينج 1 — مسار تاني، مصدر مختلف",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIxJmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي ريسينج 2",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660658&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي ريسينج 2 — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTYubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي ريسينج 2 — مسار تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIyJmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي ريسينج 3",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660657&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "دبي ريسينج 3 — مسار تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIwJmV4dGVuc2lvbj1tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "الشارقة الرياضية 1 — مسار حقيقي (لينك قابل للمشاركة)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTIubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الإمارات"
-  },
-  {
-    "name": "السعودية الرياضية 1",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660690&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "السعودية"
-  },
-  {
-    "name": "السعودية الرياضية 1 — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1NC5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "السعودية"
-  },
-  {
-    "name": "السعودية الرياضية 2",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660689&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "السعودية"
-  },
-  {
-    "name": "السعودية الرياضية 2 — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1My5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "السعودية"
-  },
-  {
-    "name": "السعودية الرياضية 3",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660688&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "السعودية"
-  },
-  {
-    "name": "السعودية الرياضية 3 — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1Mi5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "السعودية"
-  },
-  {
-    "name": "السعودية الرياضية 4",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660687&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "السعودية"
-  },
-  {
-    "name": "الكأس 1، بث مباشر (الدوري القطري)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=5868&cat=471",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 2، بث مباشر (الدوري القطري ومونديال الشباب)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=5869&cat=471",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 3، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=5870&cat=471",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 4، بث مباشر (كرة سلة وبطولات أخرى)",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=5871&cat=471",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 5، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=83424&cat=471",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 6، بث مباشر",
-    "url": "https://0.ghost-b1c.workers.dev/stream?id=83425&cat=471",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 1",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712436&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 2",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712437&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 3",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712438&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 4",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712439&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 5",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712440&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 1 — مسار إضافي (إنجليزي وقت الفحص، satlin)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDEzLm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 1 — مسار إضافي (إنجليزي وقت الفحص، vipzd)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTMubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 2 — مسار إضافي (satlin)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDE0Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 2 — مسار إضافي (vipzd)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTQubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 3 — مسار إضافي (satlin)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDE1Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 3 — مسار إضافي (vipzd)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTUubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 4 — مسار إضافي (satlin)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDE2Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 4 — مسار إضافي (vipzd)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTYubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 5 — مسار إضافي (satlin)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDE3Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 5 — مسار إضافي (vipzd)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTcubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 7 — مسار جديد (satlin)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDE5Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 7 — مسار جديد (vipzd)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTkubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 8 — مسار جديد (satlin)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDIwLm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "الكأس 8 — مسار جديد (vipzd)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MjAubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "قطر والكأس"
-  },
-  {
-    "name": "البحرين الرياضية 1",
-    "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "البحرين الرياضية 2",
-    "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "الكويت الرياضية",
-    "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "الكويت الرياضية بلس",
-    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "عمان الرياضية",
-    "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "البحرين الرياضية 1 — مسار بديل",
-    "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly81YzdiNjgzMTYyOTQzLnN0cmVhbWxvY2submV0L2xpdmUvbmdycDpzcG9ydHNvbmVfYWxsL3BsYXlsaXN0Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "البحرين الرياضية 2 — مسار بديل",
-    "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly81YzdiNjgzMTYyOTQzLnN0cmVhbWxvY2submV0L2xpdmUvbmdycDpiYWhyYWluc3BvcnRzdHdvX2FsbC9wbGF5bGlzdC5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "الكويت الرياضية — مسار بديل",
-    "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly9rd3RzcHRhLmNkbi5tYW5nb21vbG8uY29tL3NwL3NtaWw6c3Auc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "الكويت الرياضية بلس — مسار بديل",
-    "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly9rd3RzcGx0YS5jZG4ubWFuZ29tb2xvLmNvbS9zcGwvc21pbDpzcGwuc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "عمان الرياضية — مسار بديل",
-    "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly9wYXJ0bmV0YS5jZG4ubWdtbGNkbi5jb20vb21zcG9ydC9zbWlsOm9tc3BvcnQuc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "الكويت الرياضية",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660824&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "الكويت الرياضية بلس",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660818&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "عمان الرياضية",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660832&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "البحرين الرياضية 1",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=2074229&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "البحرين الرياضية 2",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=2074230&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "الخليج"
-  },
-  {
-    "name": "الأردن الرياضية",
-    "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "العراق والشام"
-  },
-  {
-    "name": "العراقية الرياضية، قناة عراقية",
-    "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "العراق والشام"
-  },
-  {
-    "name": "الأردن الرياضية — مسار بديل",
-    "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly9qcnR2LWxpdmUuZXJjZG4ubmV0L2pvcmRhbnNwb3J0aGQvam9yZGFuc3BvcnRoZC5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "العراق والشام"
-  },
-  {
-    "name": "العراقية الرياضية — مسار بديل",
-    "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly9pbW4tbGl2ZS5lc2l0ZS1sYWIuY29tL2hscy9pcmFxaWEtc3BvcnRzLTEubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "العراق والشام"
-  },
-  {
-    "name": "العراقية الرياضية",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660405&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "العراق والشام"
-  },
-  {
-    "name": "الربيع الرياضية",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660414&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "العراق والشام"
-  },
-  {
-    "name": "فلسطين الرياضية",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660734&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "العراق والشام"
-  },
-  {
-    "name": "فلسطين الرياضية — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83NjYxNy5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "العراق والشام"
-  },
-  {
-    "name": "الأردن الرياضية",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660745&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "العراق والشام"
-  },
-  {
-    "name": "الرياضية المغربية — بث أول (صوت فقط)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9zdHJlYW0tbGIubGl2ZW1lZGlhbWEuY29tL2FycnlhZGlhLXRudC9obHMvbWFzdGVyLm0zdTg",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "المغرب"
-  },
-  {
-    "name": "الرياضية المغربية — بث ثاني (صوت فقط)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9zdHJlYW0tbGIubGl2ZW1lZGlhbWEuY29tL2FycnlhZGlhLWhkLTAxL2hscy9tYXN0ZXIubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "المغرب"
-  },
-  {
-    "name": "الرياضية المغربية",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368694&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "المغرب"
-  },
-  {
-    "name": "الرياضية المغربية — أولمبياد",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=853126&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "المغرب"
-  },
-  {
-    "name": "الرياضية المغربية TNT",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368676&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "المغرب"
-  },
-  {
-    "name": "الرياضية الأولمبية المغربية — مسار جديد (HD)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDcubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "المغرب"
-  },
-  {
-    "name": "الرياضية الأولمبية المغربية — مسار جديد (4K)",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDgubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "المغرب"
-  },
-  {
-    "name": "ليبيا الرياضية 1",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660757&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "ليبيا"
-  },
-  {
-    "name": "ليبيا الرياضية 1 — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83NTkyMi5tM3U4",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "ليبيا"
-  },
-  {
-    "name": "ليبيا الرياضية 2",
-    "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660756&extension=m3u8",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "ليبيا"
-  },
-  {
-    "name": "ليبيا الرياضية 2 — مصدر تاني",
-    "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDQ1NjgubTN1OA",
-    "kind": "hls",
-    "cat": "القنوات الصوتية",
-    "group": "ليبيا"
-  },
-  {
-    "name": "أحمد يحيى 1",
-    "url": "http://anisfm.pp.ua/ahmadyahia1",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "أحمد يحيى 2",
-    "url": "http://anisfm.pp.ua/ahmadyahia2",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "أحمد يحيى 3",
-    "url": "http://anisfm.pp.ua/ahmadyahia3",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "أون سبورت إف إم",
-    "url": "https://carina.streamerr.co:2020/stream/OnSportFM",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "أون سبورت إف إم، بث ثاني",
-    "url": "http://carina.streamerr.co:8108/stream",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "إذاعة الشباب والرياضة، ماسبيرو",
-    "url": "11",
-    "kind": "dm",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "اصوات ويب 1",
-    "url": "http://15.224.51.79/listen/aswatalweb/radio.mp3",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "اصوات ويب 2",
-    "url": "http://37.157.242.105:34412/stream",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "Radio Mars",
-    "url": "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "al shabab sport",
-    "url": "https://stream-175.zeno.fm/9bouvg86zeeuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5Ym91dmc4NnplZXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlBGNlpiWlRjVHF1WmRCR0o1b2NaZXciLCJpYXQiOjE3MjAyNzcxOTAsImV4cCI6MTcyMDI3NzI1MH0.J-HPz8EVAp2O5-NWEEJAZcoN3HsCvCkWb7-xSoZRefY",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "يو إف إم 95.5، إذاعة سعودية رياضية",
-    "url": "https://stream.ufmradio.com:8003/",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "شاين 3، القناة الثالثة الجزائرية",
-    "url": "https://webradio1.tda.dz:8001/Chaine3_64K.mp3",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "شاين 1، القناة الأولى الجزائرية",
-    "url": "https://webradio1.tda.dz:8001/Chaine1_64K.mp3",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "Radio Tunisie Jeunes، تونس",
-    "url": "http://rtstream.tanitweb.com/jeunes",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "راديو الترجي، تونس",
-    "url": "https://stream.radioesperancedetunis.com:8086/radio.mp3",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "موزاييك إف إم، تونس",
-    "url": "http://radio.mosaiquefm.net:8000/mosalive",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "دو إف إم بنغازي، ليبيا",
-    "url": "https://dofm.ly/streams/benghazi",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "دو إف إم طرابلس، ليبيا",
-    "url": "https://dofm.ly/streams/tripoli",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "راديو أوريون 88.3، لبنان",
-    "url": "https://streams.radiomast.io/69a2563f-dc86-4b76-a823-a4c314b08bdf",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "راديو بلوس، المغرب",
-    "url": "https://hosting.studioradiomedia.fr:3040/stream",
-    "kind": "mp3",
-    "cat": "إذاعات",
-    "group": "إذاعات"
-  },
-  {
-    "name": "يو إف إم 95.5 — مسار شغال (بورت 8000)",
-    "url": "http://stream.ufmradio.com:8000/;stream.mp3",
-    "kind": "mp3",
-    "cat": "القنوات الصوتية",
-    "group": "إذاعات"
-  },
-  {
-    "name": "اصوات ويب 2 — مسار شغال (الهوست الرسمي)",
-    "url": "https://live.aswatalweb.com/listen/aswatalweb/radio.mp3",
-    "kind": "mp3",
-    "cat": "القنوات الصوتية",
-    "group": "إذاعات"
-  }
+ {
+  "name": "FoX FM Live 1",
+  "url": "https://vulpfm.cc/live1",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM Live 2",
+  "url": "https://vulpfm.cc/live2",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM Live 3",
+  "url": "https://vulpfm.cc/live3",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM Live 4",
+  "url": "https://vulpfm.cc/live4",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM 1",
+  "url": "https://vulpfm.cc/1",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM 2",
+  "url": "https://vulpfm.cc/2",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM 3",
+  "url": "https://vulpfm.cc/3",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM 4",
+  "url": "https://vulpfm.cc/4",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM 5",
+  "url": "https://vulpfm.cc/5",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM 6",
+  "url": "https://vulpfm.cc/6",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM 7",
+  "url": "https://vulpfm.cc/7",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM 8",
+  "url": "https://vulpfm.cc/8",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM 9",
+  "url": "https://vulpfm.cc/9",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM Xtra 1",
+  "url": "https://vulpfm.cc/xtra1",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM Xtra 2",
+  "url": "https://vulpfm.cc/xtra2",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM Xtra 3",
+  "url": "https://vulpfm.cc/xtra3",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM EN 1",
+  "url": "https://vulpfm.cc/en1",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM EN 2",
+  "url": "https://vulpfm.cc/en2",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM FR 1",
+  "url": "https://vulpfm.cc/fr1",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM FR 2",
+  "url": "https://vulpfm.cc/fr2",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "فوكس إف إم"
+ },
+ {
+  "name": "FoX FM Shahid 1",
+  "url": "https://vulpfm.cc/shahid1",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "شاهد"
+ },
+ {
+  "name": "FoX FM Shahid 2",
+  "url": "https://vulpfm.cc/shahid2",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "شاهد"
+ },
+ {
+  "name": "FoX FM Thmanyah 1",
+  "url": "https://vulpfm.cc/thmanyah1",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "ثمانية"
+ },
+ {
+  "name": "FoX FM Thmanyah 2",
+  "url": "https://vulpfm.cc/thmanyah2",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "ثمانية"
+ },
+ {
+  "name": "FoX FM Thmanyah 3",
+  "url": "https://vulpfm.cc/thmanyah3",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "ثمانية"
+ },
+ {
+  "name": "FoX FM StarzPlay 1",
+  "url": "https://vulpfm.cc/starzplay1",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "ستارز بلاي"
+ },
+ {
+  "name": "FoX FM StarzPlay 2",
+  "url": "https://vulpfm.cc/starzplay2",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "ستارز بلاي"
+ },
+ {
+  "name": "FoX FM Shasha 1",
+  "url": "https://vulpfm.cc/shasha1",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "شاشا"
+ },
+ {
+  "name": "FoX FM Shasha 2",
+  "url": "https://vulpfm.cc/shasha2",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "شاشا"
+ },
+ {
+  "name": "FoX FM Alkass 5",
+  "url": "https://vulpfm.cc/alkass5",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "الكأس"
+ },
+ {
+  "name": "FoX FM Alkass 6",
+  "url": "https://vulpfm.cc/alkass6",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "الكأس"
+ },
+ {
+  "name": "FoX FM Alkass 7",
+  "url": "https://vulpfm.cc/alkass7",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "الكأس"
+ },
+ {
+  "name": "FoX FM Alkass 8",
+  "url": "https://vulpfm.cc/alkass8",
+  "kind": "mp3",
+  "cat": "FoX FM",
+  "group": "الكأس"
+ },
+ {
+  "name": "أون سبورت 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/3947/200.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت 1 — بث تاني، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/3952/200.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت 1 — FHD",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MTk3NzkzNCZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت 1 — HD",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MTk3NzkzNiZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت 1 — SD",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MTk3NzkzNyZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت 1 — بث زيادة (HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMTMxNy5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت 1 — بث زيادة (SD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83MTg5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت 1 — بث زيادة — HD — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzExMzE3Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت 1 — بث زيادة — SD — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzcxODkubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت ماكس",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/3257/200.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت ماكس — بث تاني، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/3256/200.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت ماكس — FHD",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MTk3NzkzOCZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت ماكس — HD",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MTk3Nzk0MCZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت بلس",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/168520/200.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت بلس — بث تاني، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/155775/200.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت بلس — FHD",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MTk3Nzk0MiZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون سبورت بلس — HD",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MTk3Nzk0NCZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون تايم سبورتس 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84NTM2NjMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون تايم سبورتس 2 — مسار تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84NTM2NjIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون تايم سبورتس 2 — HD — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzg1MzY2My5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "أون تايم سبورتس 2 — مسار تاني — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzg1MzY2Mi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "كورة بلس، البث المباشر",
+  "url": "https://fastly.live.brightcove.com/6403055025112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjY0MDMwNTUwMjUxMTIifQ.Csg7lrJRiTyrEmve4yHdrm4fs715JRMK6TTz7YvCg1c/chunklist_audio0.m3u8",
+  "kind": "live",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "كورة بلس 2، بث مباشر ثاني",
+  "url": "bc:6416013238001/oUDO5XshN/kp2",
+  "kind": "live",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "كورة بلس 3، بث مباشر ثالث",
+  "url": "bc:6416013238001/oUDO5XshN/kp3",
+  "kind": "live",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الأهلي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/22320/200.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الأهلي — بث تاني، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/84/200.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الأهلي — بث تالت، صوت فقط",
+  "url": "http://149-100-11-235.sslip.io:8080/AlAhlyHD/tracks-a1/mono.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الأهلي — بث تالت (مسار بديل)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzE0OS0xMDAtMTEtMjM1LnNzbGlwLmlvOjgwODAvQWxBaGx5SEQvdHJhY2tzLWExL21vbm8ubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الأهلي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwMjU0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الأهلي — مسار ثاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MzY4NzUzJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الزمالك",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/5528/200.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الزمالك — بث تاني، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/5529/200.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الزمالك — بث تالت، صوت فقط",
+  "url": "http://149-100-11-235.sslip.io:8080/ZamalekSports/tracks-a1/mono.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الزمالك — بث تالت (مسار بديل)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzE0OS0xMDAtMTEtMjM1LnNzbGlwLmlvOjgwODAvWmFtYWxla1Nwb3J0cy90cmFja3MtYTEvbW9uby5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "قناة الزمالك",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwMjUzJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "النيل للرياضية — صوت فقط، بث مباشر",
+  "url": "http://149-100-11-235.sslip.io:8080/NileSport/tracks-a1/mono.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "النيل للرياضية — مسار بديل",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzE0OS0xMDAtMTEtMjM1LnNzbGlwLmlvOjgwODAvTmlsZVNwb3J0L3RyYWNrcy1hMS9tb25vLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "النيل للرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwMjY0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر"
+ },
+ {
+  "name": "ألوان الرياضية 1، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/156588/7193.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان"
+ },
+ {
+  "name": "ألوان الرياضية 2، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/156589/7193.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان"
+ },
+ {
+  "name": "ألوان الرياضية 3، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/156590/7193.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان"
+ },
+ {
+  "name": "ألوان الرياضية 4، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/156591/7193.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان"
+ },
+ {
+  "name": "ألوان الرياضية 5، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/156592/7193.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان"
+ },
+ {
+  "name": "ألوان الرياضية 6، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/156593/7193.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان"
+ },
+ {
+  "name": "beIN Sports 1، بث مباشر (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4128/333.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 1 — جودة ثانية (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4111/332.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 1 — جودة ثالثة (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/154718/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 1 — SS — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC81MjQwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 1 — SS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzUyNDAubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 1 — مسار تاني — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjEwMzAubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 1 — مسار تاني — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzY2MTAzMC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2، بث مباشر (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4129/333.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2 — جودة ثانية (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4113/332.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2 — جودة ثالثة (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/154719/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2 — بث رابع (SS)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk1NS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2 — بث خامس (NX)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk1Ni5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2 — SS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTU1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2 — NX — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTU2Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2 — MS — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2MC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2 — MS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTYwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2 — SA — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2MS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 2 — SA — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTYxLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3، بث مباشر (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4132/333.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3 — جودة ثانية (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4115/332.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3 — جودة ثالثة (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/154720/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3 — بث رابع (SS)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2Mi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3 — بث خامس (NX)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2My5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3 — SS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTYyLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3 — NX — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTYzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3 — MS — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2NC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3 — MS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTY0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3 — SA — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2NS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 3 — SA — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTY1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 4، بث مباشر (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4134/333.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 4 — جودة ثانية (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4119/332.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 4 — جودة ثالثة (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/154721/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 4 — بث رابع (SS)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2Ni5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 4 — بث خامس (NX)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82MDk2Ny5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 4 — SS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTY2Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 4 — NX — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzYwOTY3Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 5، بث مباشر (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4136/333.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 5 — جودة ثانية (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4123/332.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 5 — جودة ثالثة (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/154722/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 5 — بث رابع (NX)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMTc5NDUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 5 — NX — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzExNzk0NS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 6، بث مباشر (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4138/333.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 6 — جودة ثانية (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4126/332.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 6 — جودة ثالثة (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/154723/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 6 — SS — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMTc5NDkubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 6 — SS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzExNzk0OS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 6 — مسار تاني — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjEwMzUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 6 — مسار تاني — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzY2MTAzNS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 7، بث مباشر (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4139/333.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 7 — جودة ثانية (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4127/332.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 7 — جودة ثالثة (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/154724/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 7 — SS — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8yOTAzNzEubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 7 — SS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzI5MDM3MS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 7 — مسار تاني — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjEwMzYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 7 — مسار تاني — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzY2MTAzNi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 8، بث مباشر (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4170/333.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 8 — جودة ثانية (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4965/332.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 8 — جودة ثالثة (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/154725/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 8 — SS — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC81NzY0OTYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 8 — SS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzU3NjQ5Ni5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 8 — مسار تاني — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjEwMzcubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 8 — مسار تاني — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzY2MTAzNy5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 9، بث مباشر (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4967/333.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 9 — جودة ثانية (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/3961/332.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 9 — جودة ثالثة (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/154726/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 9 — SS — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC81NzY1MDAubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 9 — SS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzU3NjUwMC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 9 — مسار تاني — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjEwMzgubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports 9 — مسار تاني — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzY2MTAzOC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports الإخبارية — SS — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzUyMjkubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports الإخبارية — FHD — مصدر satlin",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8yNzcxMjgwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "beIN Sports الإخبارية — FHD — مصدر vipzd",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzI3NzEyODAubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "بي إن سبورتس الإخبارية — بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/2233/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "بي إن سبورتس الإخبارية — بث بديل",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/2233/331.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "بي إن سبورتس الإخبارية — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC81MjI5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "بي إن سبورتس الإخبارية — مسار شغال 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8yNzcxMjc5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "بي إن سبورتس المفتوحة إتش دي — بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/87509/332.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "بي إن سبورتس المفتوحة إتش دي — بث بديل",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4996/283.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
+  "name": "الشارقة الرياضية 1 (صوت فقط)",
+  "url": "2",
+  "kind": "mar",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "الشارقة الرياضية 1 — مسار حقيقي (لينك قابل للمشاركة)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "الشارقة الرياضية 2 (صوت فقط)",
+  "url": "14",
+  "kind": "mar",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي الرياضية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjYxJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي الرياضية 1 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي الرياضية 1 — مصدر تاني 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83Mzk5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي ريسينج 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU5JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي ريسينج 1 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي ريسينج 1 — مسار تاني، مصدر مختلف",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIxJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي ريسينج 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU4JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي ريسينج 2 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي ريسينج 2 — مسار تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIyJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي ريسينج 3",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU3JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "دبي ريسينج 3 — مسار تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIwJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أبوظبي الرياضية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjUzJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjEubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — مسار تاني (Starzplay HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE1JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — مسار تاني (4K)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أبوظبي الرياضية 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أبوظبي الرياضية 2 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أبوظبي الرياضية 2 — مسار تاني (Starzplay HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE3JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أبوظبي الرياضية 2 — مسار تاني (4K)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE2JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أد سبورت بريميوم 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU2JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أد سبورت بريميوم 1 — مسار تاني (Starzplay HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE5JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أد سبورت بريميوم 1 — مسار تاني (4K)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE4JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أد سبورت بريميوم 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU1JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أد سبورت بريميوم 2 — مسار تاني (Starzplay HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDIxJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أد سبورت بريميوم 2 — مسار تاني (4K)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDIwJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أد سبورت آسيا 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDIzJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أد سبورت آسيا 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDI1JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "ياس الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjYwJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "ياس الرياضية — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MDkubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "السعودية الرياضية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjkwJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
+  "name": "السعودية الرياضية 1 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1NC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
+  "name": "السعودية الرياضية 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjg5JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
+  "name": "السعودية الرياضية 2 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1My5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
+  "name": "السعودية الرياضية 3",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjg4JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
+  "name": "السعودية الرياضية 3 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1Mi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
+  "name": "السعودية الرياضية 4",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjg3JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
+  "name": "الكأس 1، بث مباشر (الدوري القطري)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/5868/471.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDM2JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 1 — مسار إضافي (إنجليزي وقت الفحص، satlin)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDEzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 1 — مسار إضافي (إنجليزي وقت الفحص، vipzd)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 2، بث مباشر (الدوري القطري ومونديال الشباب)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/5869/471.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDM3JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 2 — مسار إضافي (satlin)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDE0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 2 — مسار إضافي (vipzd)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTQubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 3، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/5870/471.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 3",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDM4JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 3 — مسار إضافي (satlin)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDE1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 3 — مسار إضافي (vipzd)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 4، بث مباشر (كرة سلة وبطولات أخرى)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/5871/471.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 4",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDM5JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 4 — مسار إضافي (satlin)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDE2Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 4 — مسار إضافي (vipzd)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 5، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/83424/471.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 5",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDQwJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 5 — مسار إضافي (satlin)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDE3Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 5 — مسار إضافي (vipzd)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTcubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 6، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p/83425/471.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 7 — مسار جديد (satlin)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDE5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 7 — مسار جديد (vipzd)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MTkubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 8 — مسار جديد (satlin)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zMjY0NDIwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس 8 — مسار جديد (vipzd)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3ZpcHpkLmNvOjg4L2xpdmUvMDIwOTUwNDc0MTgyMTEvaUdwdlpBYXVrVlpicXlqLzMyNjQ0MjAubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "البحرين الرياضية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly81YzdiNjgzMTYyOTQzLnN0cmVhbWxvY2submV0L2xpdmUvbmdycDpzcG9ydHNvbmVfYWxsL3BsYXlsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "البحرين الرياضية 1 — مسار بديل",
+  "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly81YzdiNjgzMTYyOTQzLnN0cmVhbWxvY2submV0L2xpdmUvbmdycDpzcG9ydHNvbmVfYWxsL3BsYXlsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "البحرين الرياضية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MjA3NDIyOSZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "البحرين الرياضية 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly81YzdiNjgzMTYyOTQzLnN0cmVhbWxvY2submV0L2xpdmUvbmdycDpiYWhyYWluc3BvcnRzdHdvX2FsbC9wbGF5bGlzdC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "البحرين الرياضية 2 — مسار بديل",
+  "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly81YzdiNjgzMTYyOTQzLnN0cmVhbWxvY2submV0L2xpdmUvbmdycDpiYWhyYWluc3BvcnRzdHdvX2FsbC9wbGF5bGlzdC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "البحرين الرياضية 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MjA3NDIzMCZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "الكويت الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9rd3RzcHRhLmNkbi5tYW5nb21vbG8uY29tL3NwL3NtaWw6c3Auc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "الكويت الرياضية — مسار بديل",
+  "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly9rd3RzcHRhLmNkbi5tYW5nb21vbG8uY29tL3NwL3NtaWw6c3Auc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "الكويت الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwODI0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "الكويت الرياضية بلس",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9rd3RzcGx0YS5jZG4ubWFuZ29tb2xvLmNvbS9zcGwvc21pbDpzcGwuc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "الكويت الرياضية بلس — مسار بديل",
+  "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly9rd3RzcGx0YS5jZG4ubWFuZ29tb2xvLmNvbS9zcGwvc21pbDpzcGwuc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "الكويت الرياضية بلس",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwODE4JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "عمان الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9wYXJ0bmV0YS5jZG4ubWdtbGNkbi5jb20vb21zcG9ydC9zbWlsOm9tc3BvcnQuc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "عمان الرياضية — مسار بديل",
+  "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly9wYXJ0bmV0YS5jZG4ubWdtbGNkbi5jb20vb21zcG9ydC9zbWlsOm9tc3BvcnQuc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "عمان الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwODMyJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "الأردن الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9qcnR2LWxpdmUuZXJjZG4ubmV0L2pvcmRhbnNwb3J0aGQvam9yZGFuc3BvcnRoZC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام"
+ },
+ {
+  "name": "الأردن الرياضية — مسار بديل",
+  "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly9qcnR2LWxpdmUuZXJjZG4ubmV0L2pvcmRhbnNwb3J0aGQvam9yZGFuc3BvcnRoZC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام"
+ },
+ {
+  "name": "الأردن الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzQ1JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام"
+ },
+ {
+  "name": "العراقية الرياضية، قناة عراقية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9pbW4tbGl2ZS5lc2l0ZS1sYWIuY29tL2hscy9pcmFxaWEtc3BvcnRzLTEubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام"
+ },
+ {
+  "name": "العراقية الرياضية — مسار بديل",
+  "url": "https://kora-audio.himahima638.workers.dev/p?u=aHR0cHM6Ly9pbW4tbGl2ZS5lc2l0ZS1sYWIuY29tL2hscy9pcmFxaWEtc3BvcnRzLTEubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام"
+ },
+ {
+  "name": "العراقية الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNDA1JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام"
+ },
+ {
+  "name": "الربيع الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNDE0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام"
+ },
+ {
+  "name": "فلسطين الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzM0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام"
+ },
+ {
+  "name": "فلسطين الرياضية — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83NjYxNy5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام"
+ },
+ {
+  "name": "الرياضية المغربية — بث أول (صوت فقط)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9zdHJlYW0tbGIubGl2ZW1lZGlhbWEuY29tL2FycnlhZGlhLXRudC9obHMvbWFzdGVyLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "المغرب"
+ },
+ {
+  "name": "الرياضية المغربية — بث ثاني (صوت فقط)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9zdHJlYW0tbGIubGl2ZW1lZGlhbWEuY29tL2FycnlhZGlhLWhkLTAxL2hscy9tYXN0ZXIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "المغرب"
+ },
+ {
+  "name": "الرياضية المغربية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MzY4Njk0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "المغرب"
+ },
+ {
+  "name": "الرياضية المغربية — أولمبياد",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09ODUzMTI2JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "المغرب"
+ },
+ {
+  "name": "الرياضية المغربية TNT",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MzY4Njc2JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "المغرب"
+ },
+ {
+  "name": "الرياضية الأولمبية المغربية — مسار جديد (HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDcubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "المغرب"
+ },
+ {
+  "name": "الرياضية الأولمبية المغربية — مسار جديد (4K)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDgubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "المغرب"
+ },
+ {
+  "name": "ليبيا الرياضية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzU3JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا"
+ },
+ {
+  "name": "ليبيا الرياضية 1 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83NTkyMi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا"
+ },
+ {
+  "name": "ليبيا الرياضية 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzU2JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا"
+ },
+ {
+  "name": "ليبيا الرياضية 2 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDQ1NjgubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا"
+ },
+ {
+  "name": "أحمد يحيى 1",
+  "url": "http://anisfm.pp.ua/ahmadyahia1",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "أحمد يحيى 2",
+  "url": "http://anisfm.pp.ua/ahmadyahia2",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "أحمد يحيى 3",
+  "url": "http://anisfm.pp.ua/ahmadyahia3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "أون سبورت إف إم",
+  "url": "https://carina.streamerr.co:2020/stream/OnSportFM",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "أون سبورت إف إم، بث ثاني",
+  "url": "http://carina.streamerr.co:8108/stream",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "إذاعة الشباب والرياضة، ماسبيرو",
+  "url": "11",
+  "kind": "dm",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "اصوات ويب 1",
+  "url": "http://15.224.51.79/listen/aswatalweb/radio.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "اصوات ويب 2",
+  "url": "http://37.157.242.105:34412/stream",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "اصوات ويب 2 — مسار شغال (الهوست الرسمي)",
+  "url": "https://live.aswatalweb.com/listen/aswatalweb/radio.mp3",
+  "kind": "mp3",
+  "cat": "القنوات الصوتية",
+  "group": "إذاعات"
+ },
+ {
+  "name": "Radio Mars",
+  "url": "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "Radio Tunisie Jeunes، تونس",
+  "url": "http://rtstream.tanitweb.com/jeunes",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "al shabab sport",
+  "url": "https://stream-175.zeno.fm/9bouvg86zeeuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5Ym91dmc4NnplZXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlBGNlpiWlRjVHF1WmRCR0o1b2NaZXciLCJpYXQiOjE3MjAyNzcxOTAsImV4cCI6MTcyMDI3NzI1MH0.J-HPz8EVAp2O5-NWEEJAZcoN3HsCvCkWb7-xSoZRefY",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "يو إف إم 95.5، إذاعة سعودية رياضية",
+  "url": "https://stream.ufmradio.com:8003/",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "يو إف إم 95.5 — مسار شغال (بورت 8000)",
+  "url": "http://stream.ufmradio.com:8000/;stream.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "شاين 3، القناة الثالثة الجزائرية",
+  "url": "https://webradio1.tda.dz:8001/Chaine3_64K.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "شاين 1، القناة الأولى الجزائرية",
+  "url": "https://webradio1.tda.dz:8001/Chaine1_64K.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "راديو الترجي، تونس",
+  "url": "https://stream.radioesperancedetunis.com:8086/radio.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "راديو أوريون 88.3، لبنان",
+  "url": "https://streams.radiomast.io/69a2563f-dc86-4b76-a823-a4c314b08bdf",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "راديو بلوس، المغرب",
+  "url": "https://hosting.studioradiomedia.fr:3040/stream",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "موزاييك إف إم، تونس",
+  "url": "http://radio.mosaiquefm.net:8000/mosalive",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "دو إف إم بنغازي، ليبيا",
+  "url": "https://dofm.ly/streams/benghazi",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "دو إف إم طرابلس، ليبيا",
+  "url": "https://dofm.ly/streams/tripoli",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ }
 ]
