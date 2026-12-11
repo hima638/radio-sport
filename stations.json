@@ -140,6 +140,34 @@
   "group": "فوكس إف إم"
  },
  {
+  "name": "شاهد سبورت 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NjkyLm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاهد"
+ },
+ {
+  "name": "شاهد سبورت 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NjkzLm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاهد"
+ },
+ {
+  "name": "شاهد سبورت 3",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5Njk0Lm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاهد"
+ },
+ {
+  "name": "شاهد سبورت 4",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5Njk1Lm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاهد"
+ },
+ {
   "name": "FoX FM Shahid 1",
   "url": "https://vulpfm.cc/shahid1",
   "kind": "mp3",
@@ -152,6 +180,34 @@
   "kind": "mp3",
   "cat": "FoX FM",
   "group": "شاهد"
+ },
+ {
+  "name": "ثمانية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTQ5Lm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية"
+ },
+ {
+  "name": "ثمانية 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTUwLm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية"
+ },
+ {
+  "name": "ثمانية 3",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTUxLm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية"
+ },
+ {
+  "name": "ثمانية 4",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTYyLm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية"
  },
  {
   "name": "FoX FM Thmanyah 1",
@@ -175,6 +231,27 @@
   "group": "ثمانية"
  },
  {
+  "name": "ستارز بلاي سبورت 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjE0NTMubTN1OA==",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ستارز بلاي"
+ },
+ {
+  "name": "ستارز بلاي سبورت 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjE0NTQubTN1OA==",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ستارز بلاي"
+ },
+ {
+  "name": "ستارز بلاي سبورت 3",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NjE0NTUubTN1OA==",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ستارز بلاي"
+ },
+ {
   "name": "FoX FM StarzPlay 1",
   "url": "https://vulpfm.cc/starzplay1",
   "kind": "mp3",
@@ -187,6 +264,27 @@
   "kind": "mp3",
   "cat": "FoX FM",
   "group": "ستارز بلاي"
+ },
+ {
+  "name": "شاشا 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMzAyMDM3Lm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاشا"
+ },
+ {
+  "name": "شاشا 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMzAyMDM4Lm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاشا"
+ },
+ {
+  "name": "شاشا 3",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMzAyMDM5Lm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاشا"
  },
  {
   "name": "FoX FM Shasha 1",
