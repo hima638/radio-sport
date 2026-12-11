@@ -637,6 +637,34 @@
   "group": "ألوان"
  },
  {
+  "name": "ألوان الرياضية 7، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FzdHJvemVudHYuY29tOjgwL2xpdmUvNjQ3ODY5MzE1NjkxMzU3LzM2MDE0Mjc2ODUvMTMzOTIxOS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان"
+ },
+ {
+  "name": "ألوان الرياضية 8، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FzdHJvemVudHYuY29tOjgwL2xpdmUvNjQ3ODY5MzE1NjkxMzU3LzM2MDE0Mjc2ODUvMTMzOTIyMC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان"
+ },
+ {
+  "name": "ألوان الرياضية 9، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FzdHJvemVudHYuY29tOjgwL2xpdmUvNjQ3ODY5MzE1NjkxMzU3LzM2MDE0Mjc2ODUvMTMzOTIyMS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان"
+ },
+ {
+  "name": "ألوان الرياضية 10، بث مباشر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FzdHJvemVudHYuY29tOjgwL2xpdmUvNjQ3ODY5MzE1NjkxMzU3LzM2MDE0Mjc2ODUvMTMzOTIyMi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان"
+ },
+ {
   "name": "beIN Sports 1، بث مباشر (تعليق عربي)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p/4128/333.m3u8",
   "kind": "hls",
@@ -1388,6 +1416,13 @@
  {
   "name": "أد سبورت آسيا 2",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDI1JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات"
+ },
+ {
+  "name": "أد سبورت بريميوم 3",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FzdHJvemVudHYuY29tOjgwL2xpdmUvNjQ3ODY5MzE1NjkxMzU3LzM2MDE0Mjc2ODUvMTMyMDkwNS5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "الإمارات"
