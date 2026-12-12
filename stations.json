@@ -469,6 +469,13 @@
   "group": "مصر — أون سبورت"
  },
  {
+  "name": "أون سبورت — مسار إضافي (ساتلين)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83MTg5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — أون سبورت"
+ },
+ {
   "name": "أون تايم سبورتس 2",
   "url": "http://satlin.fyi:88/live/0040110791/MvlexnJzZnIxQjL/853663.m3u8",
   "kind": "hls",
@@ -499,6 +506,13 @@
  {
   "name": "أون تايم سبورتس — أوليد",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09Nzk0ODEwJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — أون تايم سبورتس"
+ },
+ {
+  "name": "أون تايم سبورتس 2 — مسار إضافي (ساتلين)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84NTM2NjIubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "مصر — أون تايم سبورتس"
