@@ -301,6 +301,27 @@
   "group": "شاشا"
  },
  {
+  "name": "شاشا 1 — سيري آ — اكستريم",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FzdHJvemVudHYuY29tOjgwL2xpdmUvNjQ3ODY5MzE1NjkxMzU3LzM2MDE0Mjc2ODUvMTMyMjYwOS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاشا — اكستريم"
+ },
+ {
+  "name": "شاشا 2 — سيري آ — اكستريم",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FzdHJvemVudHYuY29tOjgwL2xpdmUvNjQ3ODY5MzE1NjkxMzU3LzM2MDE0Mjc2ODUvMTMyMjYxMC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاشا — اكستريم"
+ },
+ {
+  "name": "شاشا 3 — سيري آ — اكستريم",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FzdHJvemVudHYuY29tOjgwL2xpdmUvNjQ3ODY5MzE1NjkxMzU3LzM2MDE0Mjc2ODUvMTMyMjYxMy5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاشا — اكستريم"
+ },
+ {
   "name": "FoX FM Alkass 5",
   "url": "https://vulpfm.cc/alkass5",
   "kind": "mp3",
