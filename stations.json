@@ -567,6 +567,27 @@
   "group": "مصر — قناة الأهلي"
  },
  {
+  "name": "قناة الأهلي — مسار إضافي (ساتلين)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8zODUwNi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — قناة الأهلي"
+ },
+ {
+  "name": "قناة الأهلي — مسار إضافي (أوليد)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwMjU0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — قناة الأهلي"
+ },
+ {
+  "name": "قناة الأهلي — مسار إضافي (أوليد +6H)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09Nzk0ODA0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — قناة الأهلي"
+ },
+ {
   "name": "قناة الزمالك",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p/5528/200.m3u8",
   "kind": "hls",
@@ -597,6 +618,13 @@
  {
   "name": "قناة الزمالك",
   "url": "http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660253&extension=m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — قناة الزمالك"
+ },
+ {
+  "name": "قناة الزمالك — مسار إضافي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC81MzE3Mi5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "مصر — قناة الزمالك"
@@ -2205,6 +2233,34 @@
   "group": "السعودية"
  },
  {
+  "name": "السعودية الرياضية 3 — مسار إضافي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1Mi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
+  "name": "السعودية الرياضية 1 — مسار إضافي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1NC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
+  "name": "السعودية الرياضية 2 — مسار إضافي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1My5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
+  "name": "MBC+ باور سبورت",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82OTQzOTkubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية"
+ },
+ {
   "name": "الكأس 1، بث مباشر (الدوري القطري)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p/5868/471.m3u8",
   "kind": "hls",
@@ -2494,6 +2550,13 @@
  {
   "name": "البحرين الرياضية 1 — أوليد",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MjA3NDIyOSZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج"
+ },
+ {
+  "name": "عمان الرياضية — مسار إضافي (FHD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83OTUxNjMubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "الخليج"
