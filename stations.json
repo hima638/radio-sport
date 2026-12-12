@@ -1925,27 +1925,6 @@
   "group": "إذاعات"
  },
  {
-  "name": "اصوات ويب 1",
-  "url": "http://15.224.51.79/listen/aswatalweb/radio.mp3",
-  "kind": "mp3",
-  "cat": "إذاعات",
-  "group": "إذاعات"
- },
- {
-  "name": "اصوات ويب 2",
-  "url": "http://37.157.242.105:34412/stream",
-  "kind": "mp3",
-  "cat": "إذاعات",
-  "group": "إذاعات"
- },
- {
-  "name": "اصوات ويب 2 — مسار شغال (الهوست الرسمي)",
-  "url": "https://live.aswatalweb.com/listen/aswatalweb/radio.mp3",
-  "kind": "mp3",
-  "cat": "إذاعات",
-  "group": "إذاعات"
- },
- {
   "name": "Radio Mars",
   "url": "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3",
   "kind": "mp3",
@@ -2035,5 +2014,26 @@
   "kind": "mp3",
   "cat": "إذاعات",
   "group": "إذاعات"
+ },
+ {
+  "name": "اصوات ويب 1",
+  "url": "http://15.224.51.79/listen/aswatalweb/radio.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "أصوات ويب"
+ },
+ {
+  "name": "اصوات ويب 2",
+  "url": "http://37.157.242.105:34412/stream",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "أصوات ويب"
+ },
+ {
+  "name": "اصوات ويب 2 — مسار شغال (الهوست الرسمي)",
+  "url": "https://live.aswatalweb.com/listen/aswatalweb/radio.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "أصوات ويب"
  }
 ]
