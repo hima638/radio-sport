@@ -1687,6 +1687,69 @@
   "group": "بي إن سبورت — اكستريم"
  },
  {
+  "name": "beIN Sports 1 — احتياطي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfMV9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 2 — احتياطي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfMl9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 3 — احتياطي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfM19oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 4 — احتياطي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfNF9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 5 — احتياطي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfNV9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 6 — احتياطي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfNl9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 7 — احتياطي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfN19oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 8 — احتياطي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfOF9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 9 — احتياطي",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfOV9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — احتياطي"
+ },
+ {
   "name": "الشارقة الرياضية 1 (صوت فقط)",
   "url": "2",
   "kind": "mar",
@@ -2382,6 +2445,13 @@
  {
   "name": "الرياضية الأولمبية المغربية — مسار جديد (4K)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDgubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "المغرب"
+ },
+ {
+  "name": "الرياضية المغربية — مسار تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzE0OS4xMDAuMTEuMjUyOjgwMDAvcGxheS9hMDY1L2luZGV4Lm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "المغرب"
