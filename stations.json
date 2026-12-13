@@ -2644,5 +2644,33 @@
   "kind": "mp3",
   "cat": "إذاعات",
   "group": "أصوات ويب"
+ },
+ {
+  "name": "ألوان الرياضية 7 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzIxMTQxMi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — مسار شغال"
+ },
+ {
+  "name": "ألوان الرياضية 8 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzIxMTQxMy5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — مسار شغال"
+ },
+ {
+  "name": "ألوان الرياضية 9 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzIxMTQxNC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — مسار شغال"
+ },
+ {
+  "name": "ألوان الرياضية 10 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzIxMTQxNS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — مسار شغال"
  }
 ]
