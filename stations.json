@@ -2646,31 +2646,87 @@
   "group": "أصوات ويب"
  },
  {
+  "name": "ألوان الرياضية 1 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTE1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — مصدر تاني"
+ },
+ {
+  "name": "ألوان الرياضية 2 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTE4Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — مصدر تاني"
+ },
+ {
+  "name": "ألوان الرياضية 3 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTIxLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — مصدر تاني"
+ },
+ {
+  "name": "ألوان الرياضية 4 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTI0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — مصدر تاني"
+ },
+ {
+  "name": "ألوان الرياضية 5 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTI3Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — مصدر تاني"
+ },
+ {
+  "name": "ألوان الرياضية 6 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTMwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — مصدر تاني"
+ },
+ {
   "name": "ألوان الرياضية 7 — مسار شغال",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzIxMTQxMi5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "ألوان — مسار شغال"
+  "group": "ألوان — مصدر تاني"
  },
  {
   "name": "ألوان الرياضية 8 — مسار شغال",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzIxMTQxMy5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "ألوان — مسار شغال"
+  "group": "ألوان — مصدر تاني"
  },
  {
   "name": "ألوان الرياضية 9 — مسار شغال",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzIxMTQxNC5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "ألوان — مسار شغال"
+  "group": "ألوان — مصدر تاني"
  },
  {
   "name": "ألوان الرياضية 10 — مسار شغال",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzIxMTQxNS5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "ألوان — مسار شغال"
+  "group": "ألوان — مصدر تاني"
+ },
+ {
+  "name": "شاهد سبورت 1 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTA3OTY5Mi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قنوات جديدة — تجربة"
+ },
+ {
+  "name": "شاشا 1 — مسار شغال",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTMwMjAzNy5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قنوات جديدة — تجربة"
  }
 ]
