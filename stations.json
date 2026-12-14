@@ -2728,5 +2728,383 @@
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "قنوات جديدة — تجربة"
+ },
+ {
+  "name": "beIN Sports 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxMDMwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 1 — مسار 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNTI0MC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxMDMxLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 2 — مسار 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjA5NTUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 3 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxMDMyLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 3 — مسار 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjA5NjIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 4 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxMDMzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 4 — مسار 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjA5NjYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 5 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxMDM0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 5 — مسار 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjM1MDMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 6 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxMDM1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 6 — مسار 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTE3OTQ5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 7 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxMDM2Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 7 — مسار 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMjkwMzcxLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 8 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxMDM3Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 8 — مسار 2 — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNTc2NDk2Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 9 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxMDM4Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports 9 — مسار 2 — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNTc2NTAwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports GLOBAL — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNTIzNS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports GLOBAL 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNTIzNy5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports NEWS — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNTIyOS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports XTRA 1 — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMjc3Mjk4OS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports XTRA 2 — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMjc3Mjk5Mi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports XTRA 3 — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMjc3Mjk5Ni5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports AFC 1 — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNDM1OTU1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports AFC 2 — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNDM1OTU2Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports AFC 4 — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNDM1OTU4Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "beIN Sports AFC 5 — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNDM1OTYwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت — ساتلين"
+ },
+ {
+  "name": "ألوان الرياضية 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTE1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — ساتلين"
+ },
+ {
+  "name": "ألوان الرياضية 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTE4Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — ساتلين"
+ },
+ {
+  "name": "ألوان الرياضية 3 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTIxLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — ساتلين"
+ },
+ {
+  "name": "ألوان الرياضية 4 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTI0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — ساتلين"
+ },
+ {
+  "name": "ألوان الرياضية 5 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTI3Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — ساتلين"
+ },
+ {
+  "name": "ألوان الرياضية 6 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUyOTMwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ألوان — ساتلين"
+ },
+ {
+  "name": "أد سبورت بريميوم 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDU5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات — ساتلين"
+ },
+ {
+  "name": "أد سبورت بريميوم 2 — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDYyLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات — ساتلين"
+ },
+ {
+  "name": "أد سبورت آسيا 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDY4Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات — ساتلين"
+ },
+ {
+  "name": "أد سبورت آسيا 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDcwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الإمارات — ساتلين"
+ },
+ {
+  "name": "دبي الرياضية 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzM5OS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج — ساتلين"
+ },
+ {
+  "name": "الشارقة الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODAzNTEyLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج — ساتلين"
+ },
+ {
+  "name": "الكويت الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU4NC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج — ساتلين"
+ },
+ {
+  "name": "الكأس 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzI2NDQxNC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس — ساتلين"
+ },
+ {
+  "name": "العراقية الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTE1MjI5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام — ساتلين"
+ },
+ {
+  "name": "السعودية الرياضية 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTY2NTQubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية — ساتلين"
+ },
+ {
+  "name": "السعودية الرياضية 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTY2NTMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية — ساتلين"
+ },
+ {
+  "name": "عمان الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzk1MTYzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الخليج — ساتلين"
+ },
+ {
+  "name": "الأردن الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzY2MDUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام — ساتلين"
+ },
+ {
+  "name": "فلسطين الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzY2MTcubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق والشام — ساتلين"
+ },
+ {
+  "name": "ليبيا الرياضية 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU5MjIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا — ساتلين"
+ },
+ {
+  "name": "النيل للرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzI0MS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — ساتلين"
+ },
+ {
+  "name": "أون سبورت — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTEzMTcubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — ساتلين"
+ },
+ {
+  "name": "أون تايم سبورتس 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODUzNjYzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — ساتلين"
+ },
+ {
+  "name": "قناة الأهلي — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzg1MDYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — ساتلين"
+ },
+ {
+  "name": "قناة الزمالك — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNTMxNzIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — ساتلين"
  }
 ]
