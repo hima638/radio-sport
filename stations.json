@@ -4711,6 +4711,20 @@
   "group": "إذاعات"
  },
  {
+  "name": "أون سبورت إف إم — مسار تالت",
+  "url": "https://carina.streamerr.co:8108/stream2",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
+  "name": "أون سبورت إف إم — مسار رابع",
+  "url": "https://carina.streamerr.co:8108/stream3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "إذاعات"
+ },
+ {
   "name": "إذاعة الشباب والرياضة، ماسبيرو",
   "url": "11",
   "kind": "dm",
