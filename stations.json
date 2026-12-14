@@ -658,13 +658,6 @@
   "group": "مصر — كورة بلس"
  },
  {
-  "name": "كورة بلس 1 — مسار بديل (ريلاي)",
-  "url": "https://pan-audio-test.himahima638.workers.dev/f?u=aHR0cHM6Ly9mYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbS82NDAzMDU1MDI1MTEyL3VzLWVhc3QtMS82NDE2MDEzMjM4MDAxL2V5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpvYjNOMElqb2llV04zWW14MUxtVm5jbVZ6Y3k1emVua3plSGdpTENKaFkyTnZkVzUwWDJsa0lqb2lOalF4TmpBeE16SXpPREF3TVNJc0ltVm9iaUk2SW1aaGMzUnNlUzVzYVhabExtSnlhV2RvZEdOdmRtVXVZMjl0SWl3aWFYTnpJam9pWW14cGRtVXRjR3hoZVdKaFkyc3RjMjkxY21ObExXRndhU0lzSW5OMVlpSTZJbkJoZEdodFlYQjBiMnRsYmlJc0ltRjFaQ0k2V3lJMk5ERTJNREV6TWpNNE1EQXhJbDBzSW1wMGFTSTZJalkwTURNd05UVXdNalV4TVRJaWZRLkNzZzdsckpSaVR5ckVtdmU0eUhkcm00ZnM3MTVKUk1LNlRUejdZdkNnMWMvY2h1bmtsaXN0X2F1ZGlvMC5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "مصر — كورة بلس"
- },
- {
   "name": "كورة بلس 2، بث مباشر ثاني",
   "url": "bc:6416013238001/oUDO5XshN/kp2",
   "kind": "live",
@@ -675,6 +668,13 @@
   "name": "كورة بلس 3، بث مباشر ثالث",
   "url": "bc:6416013238001/oUDO5XshN/kp3",
   "kind": "live",
+  "cat": "القنوات الصوتية",
+  "group": "مصر — كورة بلس"
+ },
+ {
+  "name": "كورة بلس — البث التاني (ريلاي)",
+  "url": "https://pan-audio-test.himahima638.workers.dev/f?u=aHR0cHM6Ly9mYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbS82Mzg2MDMwMTMxMTEyL3VzLWVhc3QtMS82NDE2MDEzMjM4MDAxL2V5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpvYjNOMElqb2llV04zWW14MUxtVm5jbVZ6Y3k1emVua3plSGdpTENKaFkyTnZkVzUwWDJsa0lqb2lOalF4TmpBeE16SXpPREF3TVNJc0ltVm9iaUk2SW1aaGMzUnNlUzVzYVhabExtSnlhV2RvZEdOdmRtVXVZMjl0SWl3aWFYTnpJam9pWW14cGRtVXRjR3hoZVdKaFkyc3RjMjkxY21ObExXRndhU0lzSW5OMVlpSTZJbkJoZEdodFlYQjBiMnRsYmlJc0ltRjFaQ0k2V3lJMk5ERTJNREV6TWpNNE1EQXhJbDBzSW1wMGFTSTZJall6T0RZd016QXhNekV4TVRJaWZRLmFaYTNkZlRxeVNnYnNQR3M2NGMwX0pUZnZSMW1LVW12ZGxESjFXVGVEZ28vY2h1bmtsaXN0X2F1ZGlvMC5tM3U4",
+  "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "مصر — كورة بلس"
  },
