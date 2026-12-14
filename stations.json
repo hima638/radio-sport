@@ -182,6 +182,13 @@
   "group": "شاهد"
  },
  {
+  "name": "شاهد سبورت 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTA3OTY5Mi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "شاهد"
+ },
+ {
   "name": "ثمانية 1",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTQ5Lm0zdTg",
   "kind": "hls",
@@ -298,6 +305,13 @@
   "url": "https://vulpfm.cc/shasha2",
   "kind": "mp3",
   "cat": "FoX FM",
+  "group": "شاشا"
+ },
+ {
+  "name": "شاشا 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTMwMjAzNy5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
   "group": "شاشا"
  },
  {
@@ -3806,19 +3820,5 @@
   "kind": "mp3",
   "cat": "إذاعات",
   "group": "أصوات ويب"
- },
- {
-  "name": "شاهد سبورت 1 — مسار شغال",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTA3OTY5Mi5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "قنوات جديدة — تجربة"
- },
- {
-  "name": "شاشا 1 — مسار شغال",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTMwMjAzNy5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "قنوات جديدة — تجربة"
  }
 ]
