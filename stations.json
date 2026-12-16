@@ -3444,11 +3444,25 @@
   "group": "بي إن سبورت — احتياطي"
  },
  {
+  "name": "beIN Sports 1 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a8.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
   "name": "beIN Sports 2 — احتياطي",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfMl9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 2 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a10.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
  },
  {
   "name": "beIN Sports 3 — احتياطي",
@@ -3458,11 +3472,25 @@
   "group": "بي إن سبورت — احتياطي"
  },
  {
+  "name": "beIN Sports 3 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a11.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
   "name": "beIN Sports 4 — احتياطي",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfNF9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 4 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a12.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
  },
  {
   "name": "beIN Sports 5 — احتياطي",
@@ -3472,11 +3500,25 @@
   "group": "بي إن سبورت — احتياطي"
  },
  {
+  "name": "beIN Sports 5 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a13.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
   "name": "beIN Sports 6 — احتياطي",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfNl9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 6 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a14.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
  },
  {
   "name": "beIN Sports 7 — احتياطي",
@@ -3486,6 +3528,13 @@
   "group": "بي إن سبورت — احتياطي"
  },
  {
+  "name": "beIN Sports 7 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a15.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
   "name": "beIN Sports 8 — احتياطي",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfOF9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
   "kind": "hls",
@@ -3493,11 +3542,25 @@
   "group": "بي إن سبورت — احتياطي"
  },
  {
+  "name": "beIN Sports 8 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a16.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
+ },
+ {
   "name": "beIN Sports 9 — احتياطي",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9iZWluL2JlaW5fc3BvcnRfOV9oZC90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "بي إن سبورت — احتياطي"
+ },
+ {
+  "name": "beIN Sports 9 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a17.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت"
  },
  {
   "name": "الشارقة الرياضية 1 (صوت فقط)",
@@ -5012,78 +5075,15 @@
   "group": "قطر والكأس"
  },
  {
-  "name": "الكأس شوف 2 — HD",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9hbGthc3MvYWxrYXNzX3Nob29mXzIvaW5kZXgubTN1OA",
+  "name": "الكأس شوف — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a18.m3u8",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "قطر والكأس"
  },
  {
-  "name": "beIN Sports 1 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a8.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "beIN"
- },
- {
-  "name": "beIN Sports 2 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a10.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "beIN"
- },
- {
-  "name": "beIN Sports 3 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a11.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "beIN"
- },
- {
-  "name": "beIN Sports 4 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a12.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "beIN"
- },
- {
-  "name": "beIN Sports 5 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a13.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "beIN"
- },
- {
-  "name": "beIN Sports 6 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a14.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "beIN"
- },
- {
-  "name": "beIN Sports 7 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a15.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "beIN"
- },
- {
-  "name": "beIN Sports 8 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a16.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "beIN"
- },
- {
-  "name": "beIN Sports 9 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a17.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "beIN"
- },
- {
-  "name": "الكأس شوف — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a18.m3u8",
+  "name": "الكأس شوف 2 — HD",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9hbGthc3MvYWxrYXNzX3Nob29mXzIvaW5kZXgubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "قطر والكأس"
