@@ -5017,5 +5017,82 @@
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "قطر والكأس"
+ },
+ {
+  "name": "beIN Sports 1 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a8.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "beIN"
+ },
+ {
+  "name": "beIN Sports 2 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a10.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "beIN"
+ },
+ {
+  "name": "beIN Sports 3 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a11.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "beIN"
+ },
+ {
+  "name": "beIN Sports 4 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a12.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "beIN"
+ },
+ {
+  "name": "beIN Sports 5 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a13.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "beIN"
+ },
+ {
+  "name": "beIN Sports 6 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a14.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "beIN"
+ },
+ {
+  "name": "beIN Sports 7 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a15.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "beIN"
+ },
+ {
+  "name": "beIN Sports 8 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a16.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "beIN"
+ },
+ {
+  "name": "beIN Sports 9 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a17.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "beIN"
+ },
+ {
+  "name": "الكأس شوف — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a18.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
+ },
+ {
+  "name": "الكأس شوف 2 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a19.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس"
  }
 ]
