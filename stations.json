@@ -3490,7 +3490,8 @@
   "url": "https://ar-audio-test.himahima638.workers.dev/a12.m3u8",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "بي إن سبورت"
+  "group": "بي إن سبورت",
+  "db": 13
  },
  {
   "name": "beIN Sports 5 — احتياطي",
@@ -3518,7 +3519,8 @@
   "url": "https://ar-audio-test.himahima638.workers.dev/a14.m3u8",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "بي إن سبورت"
+  "group": "بي إن سبورت",
+  "db": 13
  },
  {
   "name": "beIN Sports 7 — احتياطي",
@@ -3532,7 +3534,8 @@
   "url": "https://ar-audio-test.himahima638.workers.dev/a15.m3u8",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "بي إن سبورت"
+  "group": "بي إن سبورت",
+  "db": 14
  },
  {
   "name": "beIN Sports 8 — احتياطي",
@@ -3546,7 +3549,8 @@
   "url": "https://ar-audio-test.himahima638.workers.dev/a16.m3u8",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "بي إن سبورت"
+  "group": "بي إن سبورت",
+  "db": 14
  },
  {
   "name": "beIN Sports 9 — احتياطي",
@@ -3560,7 +3564,8 @@
   "url": "https://ar-audio-test.himahima638.workers.dev/a17.m3u8",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "بي إن سبورت"
+  "group": "بي إن سبورت",
+  "db": 14
  },
  {
   "name": "الشارقة الرياضية 1 (صوت فقط)",
