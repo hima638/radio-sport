@@ -201,7 +201,23 @@
  },
  {
   "name": "ثمانية 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTQ5Lm0zdTg",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84NjQ1MDEubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية",
+  "db": 6
+ },
+ {
+  "name": "ثمانية 1 — مسار إضافي (HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjQ0NjQ5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية",
+  "db": 6
+ },
+ {
+  "name": "ثمانية 1 — مسار إضافي (SD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjQ0NjUwLm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "ثمانية",
@@ -4481,7 +4497,7 @@
  },
  {
   "name": "الثمانية 2 — HD (بث رياضي سعودي) — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODY0NTAyLm0zdTg",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTU2Lm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "السعودية — ساتلين",
