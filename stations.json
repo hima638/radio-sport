@@ -201,7 +201,7 @@
  },
  {
   "name": "ثمانية 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84NjQ1MDEubTN1OA",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTUyLm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "ثمانية",
@@ -209,6 +209,14 @@
  },
  {
   "name": "ثمانية 1 — مسار إضافي (HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84NjQ1MDEubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية",
+  "db": 6
+ },
+ {
+  "name": "ثمانية 1 — مسار إضافي (HD 128)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjQ0NjQ5Lm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
@@ -232,6 +240,14 @@
   "db": 6
  },
  {
+  "name": "ثمانية 2 — مسار إضافي (4K)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTU1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية",
+  "db": 6
+ },
+ {
   "name": "ثمانية 3",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTUxLm0zdTg",
   "kind": "hls",
@@ -240,8 +256,24 @@
   "db": 6
  },
  {
+  "name": "ثمانية 3 — مسار إضافي (4K)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTU4Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية",
+  "db": 6
+ },
+ {
   "name": "ثمانية 4",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTYyLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية",
+  "db": 6
+ },
+ {
+  "name": "ثمانية 4 — مسار إضافي (نفس البث)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTYxLm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "ثمانية",
@@ -4505,7 +4537,7 @@
  },
  {
   "name": "الثمانية 2 — RAW (بث رياضي سعودي) — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTA3OTU0NC5tM3U4",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTU1Lm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "السعودية — ساتلين",
