@@ -5017,33 +5017,5 @@
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "قطر والكأس"
- },
- {
-  "name": "أون سبورت 1 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a1.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "أون سبورت"
- },
- {
-  "name": "أون سبورت ماكس — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a3.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "أون سبورت"
- },
- {
-  "name": "قناة الأهلي — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a4.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الأهلي"
- },
- {
-  "name": "قناة الزمالك — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a6.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الزمالك"
  }
 ]
