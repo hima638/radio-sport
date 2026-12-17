@@ -7920,6 +7920,14 @@
   "db": 6
  },
  {
+  "name": "إم بي سي إف إم — السعودية",
+  "url": "https://radio-mbcfm.mbc.net/radio-mbcfm_1.m3u8",
+  "kind": "hls",
+  "cat": "إذاعات",
+  "group": "إذاعات",
+  "db": 6
+ },
+ {
   "name": "اصوات ويب 1",
   "url": "http://15.224.51.79/listen/aswatalweb/radio.mp3",
   "kind": "mp3",
