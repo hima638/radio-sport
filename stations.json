@@ -472,6 +472,46 @@
   "db": 6
  },
  {
+  "name": "ستارزبلاي سبورت 1 — HD — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDUzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ستارزبلاي — ساتلين",
+  "db": 6
+ },
+ {
+  "name": "ستارزبلاي سبورت 2 — HD — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDU0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ستارزبلاي — ساتلين",
+  "db": 6
+ },
+ {
+  "name": "ستارزبلاي سبورت 3 — HD — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDU1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ستارزبلاي — ساتلين",
+  "db": 6
+ },
+ {
+  "name": "ستارزبلاي كريكلاف 1 — HD — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDU2Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ستارزبلاي — ساتلين",
+  "db": 6
+ },
+ {
+  "name": "ستارزبلاي كريكلاف 2 — HD — ساتلين (سلايت بره الماتشات)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDU3Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ستارزبلاي — ساتلين",
+  "db": 6
+ },
+ {
   "name": "شاشا 1",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMzAyMDM3Lm0zdTg",
   "kind": "hls",
@@ -7120,6 +7160,38 @@
   "db": 6
  },
  {
+  "name": "الكأس شوف — HD",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9hbGthc3MvYWxrYXNzX3Nob29mXzEvaW5kZXgubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس",
+  "db": 6
+ },
+ {
+  "name": "الكأس شوف — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a18.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس",
+  "db": 6
+ },
+ {
+  "name": "الكأس شوف 2 — HD",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9hbGthc3MvYWxrYXNzX3Nob29mXzIvaW5kZXgubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس",
+  "db": 6
+ },
+ {
+  "name": "الكأس شوف 2 — صوت فقط — أسرع",
+  "url": "https://ar-audio-test.himahima638.workers.dev/a19.m3u8",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "قطر والكأس",
+  "db": 6
+ },
+ {
   "name": "الكأس 2 — ساتلين",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMzI2NDQxNC5tM3U4",
   "kind": "hls",
@@ -7960,46 +8032,6 @@
   "db": 6
  },
  {
-  "name": "ستارزبلاي سبورت 1 — HD — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDUzLm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "ستارزبلاي — ساتلين",
-  "db": 6
- },
- {
-  "name": "ستارزبلاي سبورت 2 — HD — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDU0Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "ستارزبلاي — ساتلين",
-  "db": 6
- },
- {
-  "name": "ستارزبلاي سبورت 3 — HD — ساتلين (سلايت بره الماتشات)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDU1Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "ستارزبلاي — ساتلين",
-  "db": 6
- },
- {
-  "name": "ستارزبلاي كريكلاف 1 — HD — ساتلين (سلايت بره الماتشات)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDU2Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "ستارزبلاي — ساتلين",
-  "db": 6
- },
- {
-  "name": "ستارزبلاي كريكلاف 2 — HD — ساتلين (سلايت بره الماتشات)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjYxNDU3Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "ستارزبلاي — ساتلين",
-  "db": 6
- },
- {
   "name": "MBC+ باور سبورت — 4K — ساتلين",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNjk0Mzk5Lm0zdTg",
   "kind": "hls",
@@ -8053,38 +8085,6 @@
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "ياس — ساتلين",
-  "db": 6
- },
- {
-  "name": "الكأس شوف — HD",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9hbGthc3MvYWxrYXNzX3Nob29mXzEvaW5kZXgubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "قطر والكأس",
-  "db": 6
- },
- {
-  "name": "الكأس شوف — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a18.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "قطر والكأس",
-  "db": 6
- },
- {
-  "name": "الكأس شوف 2 — HD",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2VkZ2UwMS5jZG4ub214eC5uZXQvbGl2ZS9hci9xYS9hbGthc3MvYWxrYXNzX3Nob29mXzIvaW5kZXgubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "قطر والكأس",
-  "db": 6
- },
- {
-  "name": "الكأس شوف 2 — صوت فقط — أسرع",
-  "url": "https://ar-audio-test.himahima638.workers.dev/a19.m3u8",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "قطر والكأس",
   "db": 6
  }
 ]
