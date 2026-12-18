@@ -360,6 +360,14 @@
   "db": 6
  },
  {
+  "name": "ثمانية 1 — مسار أوليد (مصدر تاني)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MTI2NDU1NiZleHRlbnNpb249bTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية",
+  "db": 6
+ },
+ {
   "name": "ثمانية 2",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTUwLm0zdTg",
   "kind": "hls",
@@ -378,6 +386,14 @@
  {
   "name": "ثمانية 2 — مسار إضافي (4K)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTU1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية",
+  "db": 6
+ },
+ {
+  "name": "ثمانية 2 — مسار أوليد (مصدر تاني)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MTI2NDU1NyZleHRlbnNpb249bTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "ثمانية",
@@ -410,6 +426,14 @@
  {
   "name": "ثمانية 3 — مسار إضافي (4K)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDc5NTU4Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ثمانية",
+  "db": 6
+ },
+ {
+  "name": "ثمانية 3 — مسار أوليد (مصدر تاني)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MTMwMzg3MSZleHRlbnNpb249bTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "ثمانية",
