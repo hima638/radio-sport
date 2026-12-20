@@ -6012,6 +6012,30 @@
   "sub": "بي إن ماكس 3"
  },
  {
+  "name": "beIN Max 3 — مصدر فالكون",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNTk2NzMxLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت",
+  "sub": "بي إن ماكس 3"
+ },
+ {
+  "name": "beIN Max 3 — مصدر فالكون",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNTk2NzIzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت",
+  "sub": "بي إن ماكس 3"
+ },
+ {
+  "name": "beIN Max 3 — مصدر فالكون",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNTk2NzM1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت",
+  "sub": "بي إن ماكس 3"
+ },
+ {
   "name": "beIN Max 4 — فالكون (FHD)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNzUwOTAxLm0zdTg",
   "kind": "hls",
@@ -6885,6 +6909,14 @@
   "sub": "بي إن جلوبال"
  },
  {
+  "name": "beIN Global 4K",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzJiMi54eXo6ODA4MC9saXZlLzU5ODI0ODc3MzYxNi83MjgxMjYxNDQ0NzQvMjA4MDgwLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت",
+  "sub": "بي إن جلوبال"
+ },
+ {
   "name": "beIN Sports AFC — SD — ساتلين (سلايت بره الماتشات)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNDM1OTYxLm0zdTg",
   "kind": "hls",
@@ -7558,6 +7590,22 @@
   "group": "بي إن سبورت",
   "db": 6,
   "sub": "بي إن إنجليزي وأمريكا"
+ },
+ {
+  "name": "beIN 1 English",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL25vdXJhNGsuY29tL2xpdmUvNjhiZGRiZDgyYzRiMS9NSU5JXzgyNjgvMTE3ODQ0MS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت",
+  "sub": "بي إن إنجليزي"
+ },
+ {
+  "name": "beIN 1 English",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL25vdXJhNGsuY29tL2xpdmUvNjhiZGRiZDgyYzRiMS9NSU5JXzgyNjgvMTE3ODQyMS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "بي إن سبورت",
+  "sub": "بي إن إنجليزي"
  },
  {
   "name": "شاهد سبورت 1",
