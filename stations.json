@@ -13365,103 +13365,481 @@
   "sub": "الكأس أخرى"
  },
  {
-  "name": "السعودية الرياضية 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjkwJmV4dGVuc2lvbj1tM3U4",
+  "name": "البحرين الرياضية 1 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTYubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
-  "db": 6,
-  "sub": "السعودية"
+  "group": "البحرين",
+  "sub": "البحرين الرياضية 1",
+  "db": 6
  },
  {
-  "name": "السعودية الرياضية 1 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1NC5tM3U4",
+  "name": "البحرين الرياضية 1 — مصدر 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly81YzdiNjgzMTYyOTQzLnN0cmVhbWxvY2submV0L2xpdmUvbmdycDpzcG9ydHNvbmVfYWxsL3BsYXlsaXN0Lm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
+  "group": "البحرين",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "البحرين الرياضية 1"
  },
  {
-  "name": "السعودية الرياضية 2",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjg5JmV4dGVuc2lvbj1tM3U4",
+  "name": "البحرين الرياضية 1 — مصدر 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MjA3NDIyOSZleHRlbnNpb249bTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
+  "group": "البحرين",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "البحرين الرياضية 1"
  },
  {
-  "name": "السعودية الرياضية 2 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1My5tM3U4",
+  "name": "البحرين الرياضية 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU4OC5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
+  "group": "البحرين",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "البحرين الرياضية 1"
  },
  {
-  "name": "السعودية الرياضية 3",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjg4JmV4dGVuc2lvbj1tM3U4",
+  "name": "البحرين الرياضية 2 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTUubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
-  "db": 6,
-  "sub": "السعودية"
+  "group": "البحرين",
+  "sub": "البحرين الرياضية 2",
+  "db": 6
  },
  {
-  "name": "السعودية الرياضية 3 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1Mi5tM3U4",
+  "name": "البحرين الرياضية 2 — مصدر 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly81YzdiNjgzMTYyOTQzLnN0cmVhbWxvY2submV0L2xpdmUvbmdycDpiYWhyYWluc3BvcnRzdHdvX2FsbC9wbGF5bGlzdC5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
+  "group": "البحرين",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "البحرين الرياضية 2"
  },
  {
-  "name": "السعودية الرياضية 4",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjg3JmV4dGVuc2lvbj1tM3U4",
+  "name": "البحرين الرياضية 2 — مصدر 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MjA3NDIzMCZleHRlbnNpb249bTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
+  "group": "البحرين",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "البحرين الرياضية 2"
  },
  {
-  "name": "السعودية الرياضية 1 — مصدر تالت",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9tM3U4LWJ5dGUuYWx3YXlzZGF0YS5uZXQvbGl2ZS85Lm0zdTg",
+  "name": "البحرين الرياضية 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU4Ny5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
+  "group": "البحرين",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "البحرين الرياضية 2"
  },
  {
-  "name": "السعودية الرياضية 2 — مصدر تالت",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9tM3U4LWJ5dGUuYWx3YXlzZGF0YS5uZXQvbGl2ZS8xMC5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
   "db": 6,
-  "sub": "السعودية"
+  "name": "موجة سبورت — البحرين، بث مباشر",
+  "group": "البحرين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNTMwMTE5Lm0zdTg",
+  "sub": "موجة سبورت"
  },
  {
-  "name": "السعودية الرياضية 3 — مصدر تالت",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9tM3U4LWJ5dGUuYWx3YXlzZGF0YS5uZXQvbGl2ZS8xNi5tM3U4",
+  "name": "الكويت الرياضية 1 — مصدر لونا (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODQubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
-  "db": 6,
-  "sub": "السعودية"
+  "group": "الكويت",
+  "sub": "الكويت الرياضية 1",
+  "db": 6
  },
  {
-  "name": "السعودية الرياضية 4 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9tM3U4LWJ5dGUuYWx3YXlzZGF0YS5uZXQvbGl2ZS8xNy5tM3U4",
+  "name": "الكويت الرياضية 1 — مصدر لونا (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAzMjgubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
+  "group": "الكويت",
+  "sub": "الكويت الرياضية 1",
+  "db": 6
+ },
+ {
+  "name": "الكويت الرياضية 1 — مصدر 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9rd3RzcHRhLmNkbi5tYW5nb21vbG8uY29tL3NwL3NtaWw6c3Auc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الكويت",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "الكويت الرياضية 1"
+ },
+ {
+  "name": "الكويت الرياضية 1 — مصدر 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwODI0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الكويت",
+  "db": 6,
+  "sub": "الكويت الرياضية 1"
+ },
+ {
+  "name": "الكويت الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU4NC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الكويت",
+  "db": 6,
+  "sub": "الكويت الرياضية 1"
+ },
+ {
+  "name": "الكويت الرياضية — ساتلين — بديل 1 (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MTQ5Mi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الكويت",
+  "db": 6,
+  "sub": "الكويت الرياضية 1"
+ },
+ {
+  "name": "الكويت الرياضية — ساتلين — بديل 1 (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MTQ5Mi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الكويت",
+  "db": 6,
+  "sub": "الكويت الرياضية 1"
+ },
+ {
+  "name": "الكويت الرياضية — مسار 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODE0OTIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الكويت",
+  "db": 6,
+  "sub": "الكويت الرياضية 1"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "الكويت الرياضية 2، بث مباشر (تعليق عربي)",
+  "group": "الكويت",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FiYzEyMy5vdmg6NzM1NS9saXZlL1BSMjM1MDA2OTUyODUyNi8zMzQ3MDY3MDY5OTQyLzIzMDgyMi5tM3U4",
+  "sub": "الكويت الرياضية 2"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "الكويت الرياضية 2 — بديل",
+  "group": "الكويت",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzJiMi54eXo6ODA4MC9saXZlLzU5ODI0ODc3MzYxNi83MjgxMjYxNDQ0NzQvNDI2Mjc3Lm0zdTg",
+  "sub": "الكويت الرياضية 2"
+ },
+ {
+  "name": "الكويت الرياضية بلس — مصدر لونا (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODAubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الكويت",
+  "sub": "الكويت الرياضية بلس",
+  "db": 6
+ },
+ {
+  "name": "الكويت الرياضية بلس — مصدر لونا (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAzMzQubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الكويت",
+  "sub": "الكويت الرياضية بلس",
+  "db": 6
+ },
+ {
+  "name": "الكويت الرياضية بلس — مصدر 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9rd3RzcGx0YS5jZG4ubWFuZ29tb2xvLmNvbS9zcGwvc21pbDpzcGwuc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الكويت",
+  "db": 6,
+  "sub": "الكويت الرياضية بلس"
+ },
+ {
+  "name": "الكويت الرياضية بلس — مصدر 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwODE4JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الكويت",
+  "db": 6,
+  "sub": "الكويت الرياضية بلس"
+ },
+ {
+  "name": "عمان الرياضية — مصدر 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9wYXJ0bmV0YS5jZG4ubWdtbGNkbi5jb20vb21zcG9ydC9zbWlsOm9tc3BvcnQuc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "عمان",
+  "db": 6,
+  "sub": "عمان الرياضية"
+ },
+ {
+  "name": "عمان الرياضية — مصدر 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwODMyJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "عمان",
+  "db": 6,
+  "sub": "عمان الرياضية"
+ },
+ {
+  "name": "عمان الرياضية — مسار إضافي (FHD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83OTUxNjMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "عمان",
+  "db": 6,
+  "sub": "عمان الرياضية"
+ },
+ {
+  "name": "عمان الرياضية — بديل 1 (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83OTUxNjYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "عمان",
+  "db": 6,
+  "sub": "عمان الرياضية"
+ },
+ {
+  "name": "عمان الرياضية — بديل 1 (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83OTUxNjYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "عمان",
+  "db": 6,
+  "sub": "عمان الرياضية"
+ },
+ {
+  "name": "عمان الرياضية — بديل 1 (3)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83OTUxNjMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "عمان",
+  "db": 6,
+  "sub": "عمان الرياضية"
+ },
+ {
+  "name": "عمان الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzk1MTYzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "عمان",
+  "db": 6,
+  "sub": "عمان الرياضية"
+ },
+ {
+  "name": "عمان الرياضية — مسار 2 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzk1MTY2Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "عمان",
+  "db": 6,
+  "sub": "عمان الرياضية"
+ },
+ {
+  "name": "عمان الرياضية — مصدر لونا (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTQubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "عمان",
+  "sub": "عمان الرياضية",
+  "db": 6
+ },
+ {
+  "name": "عمان الرياضية — مصدر لونا (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAzMDYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "عمان",
+  "sub": "عمان الرياضية",
+  "db": 6
+ },
+ {
+  "name": "الأردن الرياضية — مصدر لونا (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الأردن",
+  "sub": "الأردن الرياضية",
+  "db": 6
+ },
+ {
+  "name": "الأردن الرياضية — مصدر لونا (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAzMTUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الأردن",
+  "sub": "الأردن الرياضية",
+  "db": 6
+ },
+ {
+  "name": "الأردن الرياضية — مصدر لونا (3)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNzk2ODgubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الأردن",
+  "sub": "الأردن الرياضية",
+  "db": 6
+ },
+ {
+  "name": "الأردن الرياضية — مصدر 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9qcnR2LWxpdmUuZXJjZG4ubmV0L2pvcmRhbnNwb3J0aGQvam9yZGFuc3BvcnRoZC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الأردن",
+  "db": 6,
+  "sub": "الأردن الرياضية"
+ },
+ {
+  "name": "الأردن الرياضية — مصدر 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzQ1JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الأردن",
+  "db": 6,
+  "sub": "الأردن الرياضية"
+ },
+ {
+  "name": "الأردن الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzY2MDUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الأردن",
+  "db": 6,
+  "sub": "الأردن الرياضية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "الرابعة الرياضية 1، بث مباشر (تعليق عربي)",
+  "group": "العراق",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FiYzEyMy5vdmg6NzM1NS9saXZlL1BSMjM1MDA2OTUyODUyNi8zMzQ3MDY3MDY5OTQyLzI2OTcyMC5tM3U4",
+  "sub": "الرابعة الرياضية 1"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "الرابعة الرياضية 2، بث مباشر (تعليق عربي)",
+  "group": "العراق",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1eHR2Lm9uZS9saXZlL1NhYWQyZmV0YWgvdUdEMzI0QXJzNy8xODk3MjMubTN1OA",
+  "sub": "الرابعة الرياضية 2"
+ },
+ {
+  "name": "الربيع الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNDE0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق",
+  "db": 6,
+  "sub": "الربيع الرياضية"
+ },
+ {
+  "name": "العراقية الرياضية — مصدر لونا (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق",
+  "sub": "العراقية الرياضية",
+  "db": 6
+ },
+ {
+  "name": "العراقية الرياضية — مصدر لونا (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAyNjYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق",
+  "sub": "العراقية الرياضية",
+  "db": 6
+ },
+ {
+  "name": "العراقية الرياضية، قناة عراقية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9pbW4tbGl2ZS5lc2l0ZS1sYWIuY29tL2hscy9pcmFxaWEtc3BvcnRzLTEubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق",
+  "db": 6,
+  "sub": "العراقية الرياضية"
+ },
+ {
+  "name": "العراقية الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNDA1JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق",
+  "db": 6,
+  "sub": "العراقية الرياضية"
+ },
+ {
+  "name": "العراقية الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTE1MjI5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق",
+  "db": 6,
+  "sub": "العراقية الرياضية"
+ },
+ {
+  "name": "شباب العراق الرياضية — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "العراق",
+  "sub": "شباب العراق الرياضية",
+  "db": 6
+ },
+ {
+  "name": "فلسطين الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzM0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "فلسطين",
+  "db": 6,
+  "sub": "فلسطين الرياضية"
+ },
+ {
+  "name": "فلسطين الرياضية — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83NjYxNy5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "فلسطين",
+  "db": 6,
+  "sub": "فلسطين الرياضية"
+ },
+ {
+  "name": "فلسطين الرياضية — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzY2MTcubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "فلسطين",
+  "db": 6,
+  "sub": "فلسطين الرياضية"
+ },
+ {
+  "name": "فلسطين الرياضية — مصدر لونا (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "فلسطين",
+  "sub": "فلسطين الرياضية",
+  "db": 6
+ },
+ {
+  "name": "فلسطين الرياضية — مصدر لونا (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAyOTIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "فلسطين",
+  "sub": "فلسطين الرياضية",
+  "db": 6
  },
  {
   "name": "KSA Sports 1 — ثابت",
@@ -13470,7 +13848,7 @@
   "cat": "القنوات الصوتية",
   "group": "السعودية",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "KSA Sports 1"
  },
  {
   "name": "KSA Sports 1 — abc123",
@@ -13479,7 +13857,7 @@
   "cat": "القنوات الصوتية",
   "group": "السعودية",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "KSA Sports 1"
  },
  {
   "name": "KSA Sports 1 — فالكون",
@@ -13488,16 +13866,7 @@
   "cat": "القنوات الصوتية",
   "group": "السعودية",
   "db": 6,
-  "sub": "السعودية"
- },
- {
-  "name": "KSA Sports 2 — فالكون",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNDIzNDEwLm0zdTg=",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "السعودية",
-  "db": 6,
-  "sub": "السعودية"
+  "sub": "KSA Sports 1"
  },
  {
   "name": "KSA Sports 1 — prince4k",
@@ -13506,7 +13875,61 @@
   "cat": "القنوات الصوتية",
   "group": "السعودية",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "KSA Sports 1"
+ },
+ {
+  "name": "KSA Sports 2 — فالكون",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNDIzNDEwLm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "KSA Sports 2"
+ },
+ {
+  "name": "السعودية 24 رياضة — مصدر لونا (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTcubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "sub": "السعودية 24 رياضة",
+  "db": 6
+ },
+ {
+  "name": "السعودية 24 رياضة — مصدر لونا (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjA0MjYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "sub": "السعودية 24 رياضة",
+  "db": 6
+ },
+ {
+  "name": "السعودية الرياضية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjkwJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 1"
+ },
+ {
+  "name": "السعودية الرياضية 1 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1NC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 1"
+ },
+ {
+  "name": "السعودية الرياضية 1 — مصدر تالت",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9tM3U4LWJ5dGUuYWx3YXlzZGF0YS5uZXQvbGl2ZS85Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 1"
  },
  {
   "name": "السعودية الرياضية 1 — ساتلين",
@@ -13515,7 +13938,43 @@
   "cat": "القنوات الصوتية",
   "group": "السعودية",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "السعودية الرياضية 1"
+ },
+ {
+  "name": "السعودية الرياضية 1 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDgubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "sub": "السعودية الرياضية 1",
+  "db": 6
+ },
+ {
+  "name": "السعودية الرياضية 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjg5JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 2"
+ },
+ {
+  "name": "السعودية الرياضية 2 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1My5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 2"
+ },
+ {
+  "name": "السعودية الرياضية 2 — مصدر تالت",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9tM3U4LWJ5dGUuYWx3YXlzZGF0YS5uZXQvbGl2ZS8xMC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 2"
  },
  {
   "name": "السعودية الرياضية 2 — ساتلين",
@@ -13524,7 +13983,43 @@
   "cat": "القنوات الصوتية",
   "group": "السعودية",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "السعودية الرياضية 2"
+ },
+ {
+  "name": "السعودية الرياضية 2 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDcubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "sub": "السعودية الرياضية 2",
+  "db": 6
+ },
+ {
+  "name": "السعودية الرياضية 3",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjg4JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 3"
+ },
+ {
+  "name": "السعودية الرياضية 3 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xNjY1Mi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 3"
+ },
+ {
+  "name": "السعودية الرياضية 3 — مصدر تالت",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9tM3U4LWJ5dGUuYWx3YXlzZGF0YS5uZXQvbGl2ZS8xNi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 3"
  },
  {
   "name": "السعودية الرياضية 3 — ساتلين",
@@ -13533,60 +14028,420 @@
   "cat": "القنوات الصوتية",
   "group": "السعودية",
   "db": 6,
-  "sub": "السعودية"
+  "sub": "السعودية الرياضية 3"
  },
  {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDgubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "السعودية",
-  "sub": "السعودية",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDcubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "السعودية",
-  "sub": "السعودية",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
+  "name": "السعودية الرياضية 3 — مصدر لونا",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDYubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "السعودية",
-  "sub": "السعودية",
+  "sub": "السعودية الرياضية 3",
   "db": 6
  },
  {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTcubTN1OA",
+  "name": "السعودية الرياضية 4",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjg3JmV4dGVuc2lvbj1tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "group": "السعودية",
-  "sub": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 4"
+ },
+ {
+  "name": "السعودية الرياضية 4 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cHM6Ly9tM3U4LWJ5dGUuYWx3YXlzZGF0YS5uZXQvbGl2ZS8xNy5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "السعودية",
+  "db": 6,
+  "sub": "السعودية الرياضية 4"
+ },
+ {
+  "name": "أبوظبي الرياضية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjUzJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 1"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjEubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 1"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — مصدر تاني — بديل 1 (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC85NDc3Ni5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 1"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — مصدر تاني — بديل 1 (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC85NDc3Ni5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 1"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — مصدر تاني — بديل 1 (3)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjEubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 1"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — مسار تاني (Starzplay HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE1JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 1"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — مسار تاني (4K)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE0JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 1"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — فالكون",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvODQyNzAzLm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 1"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvOTQ3NzYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 1"
+ },
+ {
+  "name": "أبوظبي الرياضية 1 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MTAubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "sub": "أبوظبي الرياضية 1",
   "db": 6
  },
  {
-  "name": "Sa — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjA0MjYubTN1OA",
+  "name": "أبوظبي الرياضية 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU0JmV4dGVuc2lvbj1tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
-  "sub": "السعودية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 2"
+ },
+ {
+  "name": "أبوظبي الرياضية 2 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 2"
+ },
+ {
+  "name": "أبوظبي الرياضية 2 — مسار تاني (Starzplay HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE3JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 2"
+ },
+ {
+  "name": "أبوظبي الرياضية 2 — مسار تاني (4K)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE2JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 2"
+ },
+ {
+  "name": "أبوظبي الرياضية 2 — فالكون (احتياطي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvODQyNzAyLm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "db": 6,
+  "sub": "أبوظبي الرياضية 2"
+ },
+ {
+  "name": "أبوظبي الرياضية 2 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDkubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "أبو ظبي",
+  "sub": "أبوظبي الرياضية 2",
   "db": 6
  },
  {
-  "name": "DE: Tagesschau 24 LQ — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjE1OTQubTN1OA",
+  "name": "دبي الرياضية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjYxJmV4dGVuc2lvbj1tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "السعودية",
-  "sub": "السعودية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 1"
+ },
+ {
+  "name": "دبي الرياضية 1 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 1"
+ },
+ {
+  "name": "دبي الرياضية 1 — مصدر تاني — بديل 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83Mzk5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 1"
+ },
+ {
+  "name": "دبي الرياضية 1 — مصدر تاني 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83Mzk5Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 1"
+ },
+ {
+  "name": "دبي الرياضية 1 — مصدر تاني 2 — بديل 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 1"
+ },
+ {
+  "name": "دبي الرياضية 1 — فالكون (احتياطي، إنجليزي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNDIxNTk3Lm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 1"
+ },
+ {
+  "name": "دبي الرياضية 1 — كينج تي في (عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzE2MTk5NC5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 1"
+ },
+ {
+  "name": "دبي الرياضية 1 — HD — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODAzNTEzLm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 1"
+ },
+ {
+  "name": "دبي الرياضية 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzM5OS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 1"
+ },
+ {
+  "name": "دبي الرياضية 1 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "sub": "دبي الرياضية 1",
+  "db": 6
+ },
+ {
+  "name": "دبي الرياضية 2 — فالكون (عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNDIxNTk4Lm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 2"
+ },
+ {
+  "name": "دبي الرياضية 2 — كينج تي في (احتياطي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzY5Mjc1Lm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي الرياضية 2"
+ },
+ {
+  "name": "دبي الرياضية 2 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDQubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "sub": "دبي الرياضية 2",
+  "db": 6
+ },
+ {
+  "name": "دبي الرياضية 3 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDMubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "sub": "دبي الرياضية 3",
+  "db": 6
+ },
+ {
+  "name": "دبي ريسينج 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU5JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي ريسينج 1"
+ },
+ {
+  "name": "دبي ريسينج 1 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي ريسينج 1"
+ },
+ {
+  "name": "دبي ريسينج 1 — مسار تاني، مصدر مختلف",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIxJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي ريسينج 1"
+ },
+ {
+  "name": "دبي ريسينج 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODAzNTE1Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي ريسينج 1"
+ },
+ {
+  "name": "دبي ريسينج 1 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDAubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "sub": "دبي ريسينج 1",
+  "db": 6
+ },
+ {
+  "name": "دبي ريسينج 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU4JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي ريسينج 2"
+ },
+ {
+  "name": "دبي ريسينج 2 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي ريسينج 2"
+ },
+ {
+  "name": "دبي ريسينج 2 — مسار تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIyJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي ريسينج 2"
+ },
+ {
+  "name": "دبي ريسينج 2 — HD — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODAzNTE2Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي ريسينج 2"
+ },
+ {
+  "name": "دبي ريسينج 2 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTkubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "sub": "دبي ريسينج 2",
+  "db": 6
+ },
+ {
+  "name": "دبي ريسينج 3",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU3JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي ريسينج 3"
+ },
+ {
+  "name": "دبي ريسينج 3 — مسار تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIwJmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "db": 6,
+  "sub": "دبي ريسينج 3"
+ },
+ {
+  "name": "دبي ريسينج 3 — مصدر لونا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTgubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "دبي",
+  "sub": "دبي ريسينج 3",
   "db": 6
  },
  {
@@ -13594,899 +14449,107 @@
   "url": "2",
   "kind": "mar",
   "cat": "القنوات الصوتية",
-  "group": "الإمارات",
+  "group": "الشارقة",
   "db": 6,
-  "sub": "الإمارات"
+  "sub": "الشارقة الرياضية 1"
  },
  {
   "name": "الشارقة الرياضية 1 — مسار حقيقي (لينك قابل للمشاركة)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTIubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "الإمارات",
+  "group": "الشارقة",
   "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "الشارقة الرياضية 2 (صوت فقط)",
-  "url": "14",
-  "kind": "mar",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjYxJmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 1 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTMubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 1 — مصدر تاني — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83Mzk5Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 1 — مصدر تاني 2",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83Mzk5Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 1 — مصدر تاني 2 — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTMubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي ريسينج 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU5JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي ريسينج 1 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTUubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي ريسينج 1 — مسار تاني، مصدر مختلف",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIxJmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي ريسينج 2",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU4JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي ريسينج 2 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MTYubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي ريسينج 2 — مسار تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIyJmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي ريسينج 3",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU3JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي ريسينج 3 — مسار تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjI3NTIwJmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjUzJmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 1 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjEubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 1 — مصدر تاني — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC85NDc3Ni5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 1 — مصدر تاني — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC85NDc3Ni5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 1 — مصدر تاني — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjEubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 1 — مسار تاني (Starzplay HD)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE1JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 1 — مسار تاني (4K)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE0JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 2",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNjU0JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 2 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MDM1MjIubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 2 — مسار تاني (Starzplay HD)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE3JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 2 — مسار تاني (4K)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NzEyNDE2JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 1 — فالكون",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvODQyNzAzLm0zdTg=",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 2 — فالكون (احتياطي)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvODQyNzAyLm0zdTg=",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 2 — فالكون (عربي)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNDIxNTk4Lm0zdTg=",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 1 — فالكون (احتياطي، إنجليزي)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNDIxNTk3Lm0zdTg=",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 1 — كينج تي في (عربي)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzE2MTk5NC5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 2 — كينج تي في (احتياطي)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzY5Mjc1Lm0zdTg=",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
+  "sub": "الشارقة الرياضية 1"
  },
  {
   "name": "الشارقة الرياضية — كينج تي في (تعليق عربي)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzE2MTk5NS5tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "الإمارات",
+  "group": "الشارقة",
   "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "أبوظبي الرياضية 1 — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvOTQ3NzYubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي ريسينج 1 — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODAzNTE1Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي ريسينج 2 — HD — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODAzNTE2Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 1 — HD — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODAzNTEzLm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
- },
- {
-  "name": "دبي الرياضية 1 — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzM5OS5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "db": 6,
-  "sub": "الإمارات"
+  "sub": "الشارقة الرياضية 1"
  },
  {
   "name": "الشارقة الرياضية — ساتلين",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODAzNTEyLm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "الإمارات",
+  "group": "الشارقة",
   "db": 6,
-  "sub": "الإمارات"
+  "sub": "الشارقة الرياضية 1"
  },
  {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MTAubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "sub": "الإمارات",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDkubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "sub": "الإمارات",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDUubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "sub": "الإمارات",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDQubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "sub": "الإمارات",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDMubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "sub": "الإمارات",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1MDAubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "sub": "الإمارات",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTkubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "sub": "الإمارات",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTgubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "sub": "الإمارات",
-  "db": 6
- },
- {
-  "name": "Uae: Sharjah Sport HD — مصدر لونا",
+  "name": "الشارقة الرياضية 1 — مصدر لونا",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAzNTgubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "الإمارات",
-  "sub": "الإمارات",
+  "group": "الشارقة",
+  "sub": "الشارقة الرياضية 1",
   "db": 6
  },
  {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODUubTN1OA",
-  "kind": "hls",
+  "name": "الشارقة الرياضية 2 (صوت فقط)",
+  "url": "14",
+  "kind": "mar",
   "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "الأردن",
-  "db": 6
- },
- {
-  "name": "Jo — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAzMTUubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "الأردن",
-  "db": 6
- },
- {
-  "name": "JOR: Jordan Sport Hevc — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNzk2ODgubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "الأردن",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTYubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "البحرين",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTUubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "البحرين",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTMubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "العراق",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTIubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "العراق",
-  "db": 6
- },
- {
-  "name": "Iq — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAyNjYubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "العراق",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODQubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "الكويت",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODAubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "الكويت",
-  "db": 6
- },
- {
-  "name": "Kw — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAzMzQubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "الكويت",
-  "db": 6
- },
- {
-  "name": "Kw — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAzMjgubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "الكويت",
-  "db": 6
- },
- {
-  "name": "البحرين الرياضية 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly81YzdiNjgzMTYyOTQzLnN0cmVhbWxvY2submV0L2xpdmUvbmdycDpzcG9ydHNvbmVfYWxsL3BsYXlsaXN0Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
+  "group": "الشارقة",
   "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
+  "sub": "الشارقة الرياضية 2"
  },
  {
-  "name": "البحرين الرياضية 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MjA3NDIyOSZleHRlbnNpb249bTN1OA",
+  "name": "الرياضية الأولمبية المغربية — مسار جديد (HD)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDcubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "دول عربية",
+  "group": "المغرب",
   "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
+  "sub": "الرياضية الأولمبية المغربية"
  },
  {
-  "name": "البحرين الرياضية 2",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly81YzdiNjgzMTYyOTQzLnN0cmVhbWxvY2submV0L2xpdmUvbmdycDpiYWhyYWluc3BvcnRzdHdvX2FsbC9wbGF5bGlzdC5tM3U4",
+  "name": "الرياضية الأولمبية المغربية — مسار جديد (HD) — بديل 1 (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDgubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "دول عربية",
+  "group": "المغرب",
   "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
+  "sub": "الرياضية الأولمبية المغربية"
  },
  {
-  "name": "البحرين الرياضية 2",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MjA3NDIzMCZleHRlbnNpb249bTN1OA",
+  "name": "الرياضية الأولمبية المغربية — مسار جديد (HD) — بديل 1 (2)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDkubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "دول عربية",
+  "group": "المغرب",
   "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
+  "sub": "الرياضية الأولمبية المغربية"
  },
  {
-  "name": "الكويت الرياضية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9rd3RzcHRhLmNkbi5tYW5nb21vbG8uY29tL3NwL3NtaWw6c3Auc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
+  "name": "الرياضية الأولمبية المغربية — مسار جديد (4K)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDgubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "دول عربية",
+  "group": "المغرب",
   "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
+  "sub": "الرياضية الأولمبية المغربية"
  },
  {
-  "name": "الكويت الرياضية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwODI0JmV4dGVuc2lvbj1tM3U4",
+  "name": "الرياضية الأولمبية المغربية — مسار جديد (4K) — بديل 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDkubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "دول عربية",
+  "group": "المغرب",
   "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
+  "sub": "الرياضية الأولمبية المغربية"
  },
  {
-  "name": "الكويت الرياضية بلس",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9rd3RzcGx0YS5jZG4ubWFuZ29tb2xvLmNvbS9zcGwvc21pbDpzcGwuc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "الكويت الرياضية بلس",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwODE4JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "عمان الرياضية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9wYXJ0bmV0YS5jZG4ubWdtbGNkbi5jb20vb21zcG9ydC9zbWlsOm9tc3BvcnQuc3RyZWFtLnNtaWwvY2h1bmtsaXN0Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "عمان الرياضية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwODMyJmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "عمان الرياضية — مسار إضافي (FHD)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83OTUxNjMubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "عمان الرياضية — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83OTUxNjYubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "عمان الرياضية — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83OTUxNjYubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "عمان الرياضية — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83OTUxNjMubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "الكويت الرياضية — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU4NC5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "الكويت الرياضية — ساتلين — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MTQ5Mi5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "الكويت الرياضية — ساتلين — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC84MTQ5Mi5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "عمان الرياضية — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzk1MTYzLm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "عمان الرياضية — مسار 2 — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzk1MTY2Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "الكويت الرياضية — مسار 2 — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvODE0OTIubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "البحرين الرياضية 2 — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU4Ny5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "البحرين الرياضية 1 — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU4OC5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "الأردن الرياضية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9qcnR2LWxpdmUuZXJjZG4ubmV0L2pvcmRhbnNwb3J0aGQvam9yZGFuc3BvcnRoZC5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "الأردن الرياضية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzQ1JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "العراقية الرياضية، قناة عراقية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9pbW4tbGl2ZS5lc2l0ZS1sYWIuY29tL2hscy9pcmFxaWEtc3BvcnRzLTEubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "العراقية الرياضية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNDA1JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "الربيع الرياضية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNDE0JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "فلسطين الرياضية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzM0JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "فلسطين الرياضية — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83NjYxNy5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "العراقية الرياضية — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvMTE1MjI5Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "الأردن الرياضية — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzY2MDUubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "فلسطين الرياضية — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzY2MTcubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "الهدّاف — الجزائر",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83MzM2Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "راديو أوريون 88.3، لبنان",
-  "url": "https://streams.radiomast.io/69a2563f-dc86-4b76-a823-a4c314b08bdf",
-  "kind": "mp3",
-  "cat": "إذاعات",
-  "group": "دول عربية",
-  "db": 6,
-  "sub": "دول عربية - المشرق والخليج"
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0OTQubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "عمان",
-  "db": 6
- },
- {
-  "name": "Jo — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAzMDYubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "عمان",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODMubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "فلسطين",
-  "db": 6
- },
- {
-  "name": "Ps — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNjAyOTIubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "دول عربية",
-  "sub": "فلسطين",
-  "db": 6
- },
- {
-  "name": "Sport — مصدر لونا",
+  "name": "الرياضية المغربية — مصدر لونا",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODEubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "sub": "المغرب",
+  "group": "المغرب",
+  "sub": "الرياضية المغربية",
   "db": 6
  },
  {
@@ -14494,306 +14557,315 @@
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9zdHJlYW0tbGIubGl2ZW1lZGlhbWEuY29tL2FycnlhZGlhLXRudC9obHMvbWFzdGVyLm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
+  "group": "المغرب",
   "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "الرياضية المغربية"
  },
  {
   "name": "الرياضية المغربية — بث ثاني (صوت فقط)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9zdHJlYW0tbGIubGl2ZW1lZGlhbWEuY29tL2FycnlhZGlhLWhkLTAxL2hscy9tYXN0ZXIubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
+  "group": "المغرب",
   "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "الرياضية المغربية"
  },
  {
   "name": "الرياضية المغربية",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MzY4Njk0JmV4dGVuc2lvbj1tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
+  "group": "المغرب",
   "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "الرياضية المغربية"
  },
  {
   "name": "الرياضية المغربية — أولمبياد",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09ODUzMTI2JmV4dGVuc2lvbj1tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
+  "group": "المغرب",
   "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "الرياضية المغربية"
  },
  {
   "name": "الرياضية المغربية TNT",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09MzY4Njc2JmV4dGVuc2lvbj1tM3U4",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
+  "group": "المغرب",
   "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "الرياضية الأولمبية المغربية — مسار جديد (HD)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDcubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "الرياضية الأولمبية المغربية — مسار جديد (HD) — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDgubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "الرياضية الأولمبية المغربية — مسار جديد (HD) — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDkubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "الرياضية الأولمبية المغربية — مسار جديد (4K)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDgubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "الرياضية الأولمبية المغربية — مسار جديد (4K) — بديل 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC82NDY5NDkubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "الرياضية المغربية"
  },
  {
   "name": "الرياضية المغربية — مسار تاني",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovLzE0OS4xMDAuMTEuMjUyOjgwMDAvcGxheS9hMDY1L2luZGV4Lm0zdTg",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
+  "group": "المغرب",
   "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "الرياضية المغربية"
  },
  {
   "name": "الرياضية المغربية — فالكون (تعليق عربي)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNzUwNDcyLm0zdTg=",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
+  "group": "المغرب",
   "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "الرياضية المغربية"
  },
  {
   "name": "الرياضية المغربية 4K — 2b2",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzJiMi54eXo6ODA4MC9saXZlLzU5ODI0ODc3MzYxNi83MjgxMjYxNDQ0NzQvNjI2NTgzLm0zdTg=",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
+  "group": "المغرب",
   "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "ليبيا الرياضية 1",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzU3JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "ليبيا الرياضية 1 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83NTkyMi5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "ليبيا الرياضية 2",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzU2JmV4dGVuc2lvbj1tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "ليبيا الرياضية 2 — مصدر تاني",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDQ1NjgubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "ليبيا الرياضية 1 — كينج تي في (تعليق عربي)",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzIzODIxOS5tM3U4",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "ليبيا سبورت TV — 2b2",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzJiMi54eXo6ODA4MC9saXZlLzU5ODI0ODc3MzYxNi83MjgxMjYxNDQ0NzQvNjI2NjM4Lm0zdTg=",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "ليبيا الرياضية 1 — ساتلين",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU5MjIubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "الوطنية الرياضية، تونس",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9zdzEudGFuaXR3ZWIubmV0L1R1bmlzaWFUVi9fZGVmaW5zdF8vd2F0YW5pYXNwb3J0L3BsYXlsaXN0Lm0zdTg",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "الموريتانية الرياضية",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU5MzUubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "Radio Tunisie Jeunes، تونس",
-  "url": "http://rtstream.tanitweb.com/jeunes",
-  "kind": "mp3",
-  "cat": "إذاعات",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "شاين 3، القناة الثالثة الجزائرية",
-  "url": "https://webradio1.tda.dz:8001/Chaine3_64K.mp3",
-  "kind": "mp3",
-  "cat": "إذاعات",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "شاين 1، القناة الأولى الجزائرية",
-  "url": "https://webradio1.tda.dz:8001/Chaine1_64K.mp3",
-  "kind": "mp3",
-  "cat": "إذاعات",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
- },
- {
-  "name": "راديو الترجي، تونس",
-  "url": "https://stream.radioesperancedetunis.com:8086/radio.mp3",
-  "kind": "mp3",
-  "cat": "إذاعات",
-  "group": "المغرب العربي",
-  "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "الرياضية المغربية"
  },
  {
   "name": "راديو بلوس، المغرب",
   "url": "https://hosting.studioradiomedia.fr:3040/stream",
   "kind": "mp3",
   "cat": "إذاعات",
-  "group": "المغرب العربي",
+  "group": "المغرب",
   "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "راديو بلوس"
+ },
+ {
+  "name": "الهدّاف — الجزائر",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83MzM2Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "الجزائر",
+  "db": 6,
+  "sub": "الهدّاف (الجزائر)"
+ },
+ {
+  "name": "شاين 1، القناة الأولى الجزائرية",
+  "url": "https://webradio1.tda.dz:8001/Chaine1_64K.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "الجزائر",
+  "db": 6,
+  "sub": "شاين 1 (القناة الأولى الجزائرية)"
+ },
+ {
+  "name": "شاين 3، القناة الثالثة الجزائرية",
+  "url": "https://webradio1.tda.dz:8001/Chaine3_64K.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "الجزائر",
+  "db": 6,
+  "sub": "شاين 3 (القناة الثالثة الجزائرية)"
+ },
+ {
+  "name": "Radio Tunisie Jeunes، تونس",
+  "url": "http://rtstream.tanitweb.com/jeunes",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "تونس",
+  "db": 6,
+  "sub": "Radio Tunisie Jeunes"
+ },
+ {
+  "name": "الوطنية الرياضية، تونس",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cHM6Ly9zdzEudGFuaXR3ZWIubmV0L1R1bmlzaWFUVi9fZGVmaW5zdF8vd2F0YW5pYXNwb3J0L3BsYXlsaXN0Lm0zdTg",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "تونس",
+  "db": 6,
+  "sub": "الوطنية الرياضية (تونس)"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "تونس الرياضية (Tunisia Sport)، بث مباشر",
+  "group": "تونس",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2xpbmUubWVtYmVyODQ4cHgueHl6L2xpdmUvYTEybWt0YWUxOTIvNDk4QzNELzE4MjMwMzkubTN1OA",
+  "sub": "تونس الرياضية (Tunisia Sport)"
+ },
+ {
+  "name": "راديو الترجي، تونس",
+  "url": "https://stream.radioesperancedetunis.com:8086/radio.mp3",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "تونس",
+  "db": 6,
+  "sub": "راديو الترجي"
  },
  {
   "name": "موزاييك إف إم، تونس",
   "url": "http://radio.mosaiquefm.net:8000/mosalive",
   "kind": "mp3",
   "cat": "إذاعات",
-  "group": "المغرب العربي",
+  "group": "تونس",
   "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "موزاييك إف إم"
  },
  {
   "name": "دو إف إم بنغازي، ليبيا",
   "url": "https://dofm.ly/streams/benghazi",
   "kind": "mp3",
   "cat": "إذاعات",
-  "group": "المغرب العربي",
+  "group": "ليبيا",
   "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "دو إف إم بنغازي"
  },
  {
   "name": "دو إف إم طرابلس، ليبيا",
   "url": "https://dofm.ly/streams/tripoli",
   "kind": "mp3",
   "cat": "إذاعات",
-  "group": "المغرب العربي",
+  "group": "ليبيا",
   "db": 6,
-  "sub": "المغرب العربي"
+  "sub": "دو إف إم طرابلس"
  },
  {
-  "name": "Sport — مصدر لونا",
+  "name": "ليبيا الرياضية 1",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzU3JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا",
+  "db": 6,
+  "sub": "ليبيا الرياضية 1"
+ },
+ {
+  "name": "ليبيا الرياضية 1 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC83NTkyMi5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا",
+  "db": 6,
+  "sub": "ليبيا الرياضية 1"
+ },
+ {
+  "name": "ليبيا الرياضية 1 — كينج تي في (تعليق عربي)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzIzODIxOS5tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا",
+  "db": 6,
+  "sub": "ليبيا الرياضية 1"
+ },
+ {
+  "name": "ليبيا الرياضية 1 — ساتلين",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU5MjIubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا",
+  "db": 6,
+  "sub": "ليبيا الرياضية 1"
+ },
+ {
+  "name": "ليبيا الرياضية 1 — مصدر لونا (1)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODcubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "sub": "ليبيا",
+  "group": "ليبيا",
+  "sub": "ليبيا الرياضية 1",
   "db": 6
  },
  {
-  "name": "Sport — مصدر لونا",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODYubTN1OA",
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "sub": "ليبيا",
-  "db": 6
- },
- {
-  "name": "Ly — مصدر لونا",
+  "name": "ليبيا الرياضية 1 — مصدر لونا (2)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1NDMubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "sub": "ليبيا",
+  "group": "ليبيا",
+  "sub": "ليبيا الرياضية 1",
   "db": 6
  },
  {
-  "name": "Ly — مصدر لونا",
+  "name": "ليبيا الرياضية 2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09NjYwNzU2JmV4dGVuc2lvbj1tM3U4",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا",
+  "db": 6,
+  "sub": "ليبيا الرياضية 2"
+ },
+ {
+  "name": "ليبيا الرياضية 2 — مصدر تاني",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/q?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS8wMDQwMTEwNzkxL012bGV4bkp6Wm5JeFFqTC8xMDQ1NjgubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا",
+  "db": 6,
+  "sub": "ليبيا الرياضية 2"
+ },
+ {
+  "name": "ليبيا الرياضية 2 — مصدر لونا (1)",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE0ODYubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا",
+  "sub": "ليبيا الرياضية 2",
+  "db": 6
+ },
+ {
+  "name": "ليبيا الرياضية 2 — مصدر لونا (2)",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1bmE0ay5ldTo4MC9saXZlL3VzZXJzb2tvMjYvdnNhdDIwMjYvNTE1NDIubTN1OA",
   "kind": "hls",
   "cat": "القنوات الصوتية",
-  "group": "المغرب العربي",
-  "sub": "ليبيا",
+  "group": "ليبيا",
+  "sub": "ليبيا الرياضية 2",
   "db": 6
+ },
+ {
+  "name": "ليبيا سبورت TV — 2b2",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzJiMi54eXo6ODA4MC9saXZlLzU5ODI0ODc3MzYxNi83MjgxMjYxNDQ0NzQvNjI2NjM4Lm0zdTg=",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "ليبيا",
+  "db": 6,
+  "sub": "ليبيا سبورت TV"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "ليبيا سبورت TV، بث مباشر (تعليق عربي)",
+  "group": "ليبيا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzJiMi54eXo6ODA4MC9saXZlLzU5ODI0ODc3MzYxNi83MjgxMjYxNDQ0NzQvNjI2NjM4Lm0zdTg",
+  "sub": "ليبيا سبورت TV"
+ },
+ {
+  "name": "الموريتانية الرياضية",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU5MzUubTN1OA",
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "group": "موريتانيا",
+  "db": 6,
+  "sub": "الموريتانية الرياضية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "الموريتانية الرياضية (Arryadia MR)، بث مباشر",
+  "group": "موريتانيا",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU5MzUubTN1OA",
+  "sub": "الموريتانية الرياضية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "السودان الرياضية، بث مباشر",
+  "group": "السودان",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL25vdXJhNGsuY29tL2xpdmUvNjhiZGRiZDgyYzRiMS9NSU5JXzgyNjgvMzEwNjk5Lm0zdTg",
+  "sub": "السودان الرياضية"
+ },
+ {
+  "name": "راديو أوريون 88.3، لبنان",
+  "url": "https://streams.radiomast.io/69a2563f-dc86-4b76-a823-a4c314b08bdf",
+  "kind": "mp3",
+  "cat": "إذاعات",
+  "group": "لبنان",
+  "db": 6,
+  "sub": "راديو أوريون 88.3"
  },
  {
   "name": "ألوان الرياضية 1، بث مباشر",
@@ -17643,24 +17715,6 @@
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "db": 6,
-  "name": "السودان الرياضية، بث مباشر",
-  "group": "قنوات أخرى",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL25vdXJhNGsuY29tL2xpdmUvNjhiZGRiZDgyYzRiMS9NSU5JXzgyNjgvMzEwNjk5Lm0zdTg",
-  "sub": "قنوات تانية"
- },
- {
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "db": 6,
-  "name": "الموريتانية الرياضية (Arryadia MR)، بث مباشر",
-  "group": "قنوات أخرى",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU5MzUubTN1OA",
-  "sub": "قنوات تانية"
- },
- {
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "db": 6,
   "name": "SOLO SPORT 1، بث مباشر",
   "group": "قنوات أخرى",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzI1MDAwMC5tM3U4",
@@ -17724,72 +17778,9 @@
   "kind": "hls",
   "cat": "القنوات الصوتية",
   "db": 6,
-  "name": "موجة سبورت — البحرين، بث مباشر",
-  "group": "قنوات أخرى",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNTMwMTE5Lm0zdTg",
-  "sub": "قنوات تانية"
- },
- {
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "db": 6,
   "name": "سبورت بلس، بث مباشر",
   "group": "قنوات أخرى",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzI1MDczNi5tM3U4",
-  "sub": "قنوات تانية"
- },
- {
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "db": 6,
-  "name": "الرابعة الرياضية 1، بث مباشر (تعليق عربي)",
-  "group": "قنوات أخرى",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FiYzEyMy5vdmg6NzM1NS9saXZlL1BSMjM1MDA2OTUyODUyNi8zMzQ3MDY3MDY5OTQyLzI2OTcyMC5tM3U4",
-  "sub": "قنوات تانية"
- },
- {
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "db": 6,
-  "name": "الرابعة الرياضية 2، بث مباشر (تعليق عربي)",
-  "group": "قنوات أخرى",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1eHR2Lm9uZS9saXZlL1NhYWQyZmV0YWgvdUdEMzI0QXJzNy8xODk3MjMubTN1OA",
-  "sub": "قنوات تانية"
- },
- {
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "db": 6,
-  "name": "الكويت الرياضية 2، بث مباشر (تعليق عربي)",
-  "group": "قنوات أخرى",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FiYzEyMy5vdmg6NzM1NS9saXZlL1BSMjM1MDA2OTUyODUyNi8zMzQ3MDY3MDY5OTQyLzIzMDgyMi5tM3U4",
-  "sub": "قنوات تانية"
- },
- {
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "db": 6,
-  "name": "الكويت الرياضية 2 — بديل",
-  "group": "قنوات أخرى",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzJiMi54eXo6ODA4MC9saXZlLzU5ODI0ODc3MzYxNi83MjgxMjYxNDQ0NzQvNDI2Mjc3Lm0zdTg",
-  "sub": "قنوات تانية"
- },
- {
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "db": 6,
-  "name": "ليبيا سبورت TV، بث مباشر (تعليق عربي)",
-  "group": "قنوات أخرى",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzJiMi54eXo6ODA4MC9saXZlLzU5ODI0ODc3MzYxNi83MjgxMjYxNDQ0NzQvNjI2NjM4Lm0zdTg",
-  "sub": "قنوات تانية"
- },
- {
-  "kind": "hls",
-  "cat": "القنوات الصوتية",
-  "db": 6,
-  "name": "تونس الرياضية (Tunisia Sport)، بث مباشر",
-  "group": "قنوات أخرى",
-  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2xpbmUubWVtYmVyODQ4cHgueHl6L2xpdmUvYTEybWt0YWUxOTIvNDk4QzNELzE4MjMwMzkubTN1OA",
   "sub": "قنوات تانية"
  }
 ]
