@@ -17638,5 +17638,158 @@
   "group": "قنوات أخرى",
   "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3Jlc3RyZWFtLm9sZWQtb3R0Lm5ldC9wbGF5L2xpdmUucGhwP21hYz0wMDoxQTo3OTpDNDoxQzo2NSZzdHJlYW09Nzk0NzU3JmV4dGVuc2lvbj1tM3U4",
   "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "السودان الرياضية، بث مباشر",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL25vdXJhNGsuY29tL2xpdmUvNjhiZGRiZDgyYzRiMS9NSU5JXzgyNjgvMzEwNjk5Lm0zdTg",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "الموريتانية الرياضية (Arryadia MR)، بث مباشر",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL3NhdGxpbi5meWk6ODgvbGl2ZS82OTQ1NzI3NDU5LzU5NDU3MDE2NjMvNzU5MzUubTN1OA",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "SOLO SPORT 1، بث مباشر",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzI1MDAwMC5tM3U4",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "SOLO SPORT 2، بث مباشر (تعليق عربي)",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzI1MDAwNi5tM3U4",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "SOLO SPORT 3، بث مباشر (تعليق عربي)",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzI1MDAxMC5tM3U4",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "SOLO SPORT 4، بث مباشر",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzI1MDAxNC5tM3U4",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "SOLO SPORT 5، بث مباشر",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzI1MDAxOC5tM3U4",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "SOLO SPORT F1، بث مباشر",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzI1MDAyNi5tM3U4",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "SOLO SPORT WWE، بث مباشر",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzI1MDAzMC5tM3U4",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "موجة سبورت — البحرين، بث مباشر",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2ZhbGNvbi1zYS54eXovbGl2ZS84NTE4MTg5ODA4LzQxMjQyNjc5MTEvNTMwMTE5Lm0zdTg",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "سبورت بلس، بث مباشر",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2tpbmd0di5uZXQvbGl2ZS9TYWFkbW9oYW1tYWRpYTEvNTJUcUxGTVpIUU1hSXZBLzI1MDczNi5tM3U4",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "الرابعة الرياضية 1، بث مباشر (تعليق عربي)",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FiYzEyMy5vdmg6NzM1NS9saXZlL1BSMjM1MDA2OTUyODUyNi8zMzQ3MDY3MDY5OTQyLzI2OTcyMC5tM3U4",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "الرابعة الرياضية 2، بث مباشر (تعليق عربي)",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2x1eHR2Lm9uZS9saXZlL1NhYWQyZmV0YWgvdUdEMzI0QXJzNy8xODk3MjMubTN1OA",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "الكويت الرياضية 2، بث مباشر (تعليق عربي)",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2FiYzEyMy5vdmg6NzM1NS9saXZlL1BSMjM1MDA2OTUyODUyNi8zMzQ3MDY3MDY5OTQyLzIzMDgyMi5tM3U4",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "الكويت الرياضية 2 — بديل",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzJiMi54eXo6ODA4MC9saXZlLzU5ODI0ODc3MzYxNi83MjgxMjYxNDQ0NzQvNDI2Mjc3Lm0zdTg",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "ليبيا سبورت TV، بث مباشر (تعليق عربي)",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovLzJiMi54eXo6ODA4MC9saXZlLzU5ODI0ODc3MzYxNi83MjgxMjYxNDQ0NzQvNjI2NjM4Lm0zdTg",
+  "sub": "قنوات تانية"
+ },
+ {
+  "kind": "hls",
+  "cat": "القنوات الصوتية",
+  "db": 6,
+  "name": "تونس الرياضية (Tunisia Sport)، بث مباشر",
+  "group": "قنوات أخرى",
+  "url": "https://cold-wind-87f2.himahima638.workers.dev/p?u=aHR0cDovL2xpbmUubWVtYmVyODQ4cHgueHl6L2xpdmUvYTEybWt0YWUxOTIvNDk4QzNELzE4MjMwMzkubTN1OA",
+  "sub": "قنوات تانية"
  }
 ]
